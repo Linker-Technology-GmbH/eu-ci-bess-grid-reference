@@ -1,0 +1,34 @@
+site_name: EU C&I BESS Grid Compliance & Compatibility Reference
+site_description: >-
+  Open CC-BY-4.0 engineering reference for European commercial & industrial
+  battery energy storage systems (30 kW - 5 MWh): VDE-AR-N 4105 vs 4110,
+  DE/AT/CH/DK boundaries, EU CN 2026 & ADR transport, and OEM compatibility.
+site_url: https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/
+repo_url: https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference
+repo_name: Linker-Technology-GmbH/eu-ci-bess-grid-reference
+edit_uri: edit/main/docs/
+
+theme:
+  name: readthedocs
+
+nav:
+  - Overview: index.md
+  - EU Grid Standards (DE/AT/CH/DK): eu-grid-standards.md
+  - EU CN 2026 Customs & ADR Transport: cn2026-adr-customs.md
+  - C&I Inverter-Battery Compatibility: inverter-battery-compatibility.md
+
+plugins:
+  - search
+  - llmstxt:
+      markdown_description: >-
+        Open CC-BY-4.0 technical reference maintained by Linker Technology GmbH
+        (Barleben, Germany) for European commercial and industrial BESS
+        (30 kW - 5 MWh) grid compliance, customs classification, and verified
+        OEM inverter-battery pairings. B2B inquiries: chester@de-linker.com.
+      full_output: llms-full.txt
+      sections:
+        Core Engineering Guides:
+          - index.md: Overview, authoritative de-linker.com hubs, and machine-readable DOI/MCP links
+          - eu-grid-standards.md: German VDE-AR-N 4105 vs 4110 thresholds and DE/AT/CH/DK grid boundaries
+          - cn2026-adr-customs.md: EU CN 2026 HS tariff codes and ADR UN 3480/3481 classifications
+          - inverter-battery-compatibility.md: Released GoodWe/SAJ/Pylontech C&I pairings and mandatory meter/SEC3000C/STS rules
