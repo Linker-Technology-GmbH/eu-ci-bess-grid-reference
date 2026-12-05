@@ -2,7 +2,8 @@ site_name: EU C&I BESS Grid Compliance & Compatibility Reference
 site_description: >-
   Open CC-BY-4.0 engineering reference for European commercial & industrial
   battery energy storage systems (30 kW - 5 MWh): VDE-AR-N 4105 vs 4110,
-  DE/AT/CH/DK boundaries, EU CN 2026 & ADR transport, and OEM compatibility.
+  DE/AT/CH/DK boundaries, EU CN 2026 & ADR transport, OEM compatibility,
+  and 100-261 kWh outdoor cabinet benchmarks (EN/DE).
 site_url: https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/
 repo_url: https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference
 repo_name: Linker-Technology-GmbH/eu-ci-bess-grid-reference
@@ -10,12 +11,30 @@ edit_uri: edit/main/docs/
 
 theme:
   name: readthedocs
+  navigation_depth: 3
+  collapse_navigation: false
+  sticky_navigation: true
+  titles_only: false
+  prev_next_buttons_location: bottom
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - toc:
+      permalink: true
+      toc_depth: 3
 
 nav:
   - Overview: index.md
   - EU Grid Standards (DE/AT/CH/DK): eu-grid-standards.md
   - EU CN 2026 Customs & ADR Transport: cn2026-adr-customs.md
   - C&I Inverter-Battery Compatibility: inverter-battery-compatibility.md
+  - 100-261 kWh Outdoor Cabinets (EN): ci-battery-cabinets-100-261-kwh-en.md
+  - Gewerbespeicher 100-261 kWh (DE): gewerbespeicher-100-261-kwh-de.md
 
 plugins:
   - search
@@ -23,8 +42,9 @@ plugins:
       markdown_description: >-
         Open CC-BY-4.0 technical reference maintained by Linker Technology GmbH
         (Barleben, Germany) for European commercial and industrial BESS
-        (30 kW - 5 MWh) grid compliance, customs classification, and verified
-        OEM inverter-battery pairings. B2B inquiries: chester@de-linker.com.
+        (30 kW - 5 MWh) grid compliance, customs classification, verified
+        OEM inverter-battery pairings, and 100-261 kWh outdoor commercial
+        cabinet benchmarks (EN/DE). B2B inquiries: chester@de-linker.com.
       full_output: llms-full.txt
       sections:
         Core Engineering Guides:
@@ -32,3 +52,6 @@ plugins:
           - eu-grid-standards.md: German VDE-AR-N 4105 vs 4110 thresholds and DE/AT/CH/DK grid boundaries
           - cn2026-adr-customs.md: EU CN 2026 HS tariff codes and ADR UN 3480/3481 classifications
           - inverter-battery-compatibility.md: Released GoodWe/SAJ/Pylontech C&I pairings and mandatory meter/SEC3000C/STS rules
+        Commercial Cabinet Benchmarks (100-261 kWh):
+          - ci-battery-cabinets-100-261-kwh-en.md: Datasheet-verified EN quick reference for 8 brands / 9 European 100-261 kWh outdoor C&I battery cabinets (50 kW 4h runtime, TA Laerm, warranties, VDE 4105/4110)
+          - gewerbespeicher-100-261-kwh-de.md: Datenblattgepruefte DE-Kurzreferenz zu 8 Marken / 9 Outdoor-Gewerbespeichern 100-261 kWh (50-kW-Laufzeit, TA Laerm, Garantien, VDE 4105/4110)
