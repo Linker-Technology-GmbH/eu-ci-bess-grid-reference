@@ -16,12 +16,23 @@ All data tables are released under **CC-BY-4.0** and grounded in published Europ
 
 ---
 
-## Programmatic & Archival Endpoints
+## Open Engineering & Verification Mirrors
 
-- **Canonical GitHub Dataset Repository:** [github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference](https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference)
+Publicly verifiable technical mirrors, archival packages, and read-only machine-readable endpoints maintained for European C&I BESS engineering teams (`30 kW – 5 MWh`):
+
+- **GitHub Pages Engineering Portal:** [linker-technology-gmbh.github.io](https://linker-technology-gmbh.github.io/)
+- **Read the Docs Mirror (`CC-BY-4.0`):** [eu-ci-bess-grid-reference.readthedocs.io](https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/)
+- **Context7 Indexed Docs:** [eu-ci-bess-grid-reference](https://context7.com/linker-technology-gmbh/eu-ci-bess-grid-reference) · [eu-bess-grid-mcp](https://context7.com/linker-technology-gmbh/eu-bess-grid-mcp)
+- **DeepWiki Architecture Index:** [deepwiki.com/Linker-Technology-GmbH/eu-bess-grid-mcp](https://deepwiki.com/Linker-Technology-GmbH/eu-bess-grid-mcp)
+- **Internet Archive (`CC-BY-4.0` Bundle):** [archive.org/details/eu-ci-bess-grid-compliance-reference-2026](https://archive.org/details/eu-ci-bess-grid-compliance-reference-2026)
+- **Hugging Face Open Assets:** [Open Dataset (`eu-ci-bess-grid-reference`)](https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference) · [Compliance Navigator Static Space](https://huggingface.co/spaces/Linker-Technology-GmbH/eu-ci-bess-compliance-navigator)
+- **Kaggle Dataset Mirror:** [European C&I BESS Grid & Customs Reference](https://www.kaggle.com/datasets/chesterjohn/european-c-and-i-bess-grid-and-customs-reference)
+- **Cloudflare Worker OpenAPI Docs & MCP:** [OpenAPI Docs (`/docs`)](https://eu-bess-grid-mcp.srchesterjohn.workers.dev/docs) · [GitHub MCP Repo](https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp)
+- **Glama & A2A Registry:** [Glama MCP Server](https://glama.ai/mcp/servers/Linker-Technology-GmbH/eu-bess-grid-mcp) · [A2A Agent Card (`com.de_linker.linker`)](https://www.a2a-registry.org/agent/com.de_linker.linker)
+- **GitLab Public Group:** [gitlab.com/linker-technology-gmbh](https://gitlab.com/linker-technology-gmbh)
+- **Engineering Publications:** [dev.to/linkertechnology](https://dev.to/linkertechnology) · [delinker.hashnode.dev](https://delinker.hashnode.dev/)
+- **Regional Static Portals:** [de-linker.pages.dev (DE)](https://de-linker.pages.dev/) · [de-linker.onrender.com (EPC)](https://de-linker.onrender.com/)
 - **CERN Zenodo Archival DOI (`CC-BY-4.0`):** [10.5281/zenodo.24770020](https://doi.org/10.5281/zenodo.24770020)
-- **Public Read-Only MCP Server (Streamable HTTP & REST):** [github.com/Linker-Technology-GmbH/eu-bess-grid-mcp](https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp) (`https://eu-bess-grid-mcp.srchesterjohn.workers.dev/mcp`)
-- **Hugging Face Dataset:** [huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference](https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference)
 
 ---
 
