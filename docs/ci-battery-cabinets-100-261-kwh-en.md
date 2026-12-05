@@ -1,7 +1,7 @@
 # European 100–261 kWh Commercial Battery Cabinets: Engineering Quick Reference (2026)
 
 !!! info "Verification Scope (2026-12-05)"
-    Datasheet- and warranty-PDF-verified reference for **8 brands and 9 outdoor commercial battery cabinets** in the 100–261 kWh class (B2B scope: 30 kW – 5 MWh), maintained by [Linker Technology GmbH](https://de-linker.com/) (Barleben, Germany). Full comparative narrative and 18 primary citations: [100–261 kWh Commercial Battery Cabinets Europe (2026)](https://de-linker.com/commercial-battery-storage-cabinet-100-261-kwh-europe/).
+    Datasheet- and warranty-PDF-verified reference for **8 brands and 9 outdoor commercial battery cabinets** in the 100–261 kWh class (B2B scope: 30 kW – 5 MWh), maintained by [Linker Technology GmbH](https://de-linker.com/) (Barleben, Germany). Full comparative narrative and 18 primary citations: [100–261 kWh Commercial Battery Cabinets Europe (2026)](https://de-linker.com/commercial-battery-storage-cabinet-100-261-kwh-europe/) · Printable 8-page technical deck: [Download 2026 Engineering Summary PDF](https://de-linker.com/downloads/engineering-toolkit/linker-eu-ci-battery-cabinets-100-261-kwh-2026-en.pdf).
 
 !!! warning "German Grid, Metering & Acoustic Red Lines"
     Check cumulative site apparent power (ΣSAmax) and continuous phase current before specifying switchgear. In Germany, external central NA-Schutz (zNAS) applies above **30 kVA**, semi-indirect CT metering (Wandlermessung under VDE-AR-N 4100) applies above **44 A** continuous current, and VDE-AR-N 4110 Type B medium-voltage rules begin at **135 kW** (subject to § 2(4) NELEV checks). Always confirm active **ZEREZ-ID** unit certificates and **TA Lärm** nighttime setback distances before issuing purchase orders.

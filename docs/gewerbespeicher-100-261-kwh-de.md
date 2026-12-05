@@ -1,7 +1,7 @@
 # Gewerbespeicher 100–261 kWh (Outdoor): Technische Kurzreferenz Europa 2026
 
 !!! info "Prüfumfang & Stand (05.12.2026)"
-    Datenblatt- und garantiegeprüfte Kurzreferenz für **8 Marken und 9 Outdoor-Gewerbespeicher** der Klasse 100 bis 261 kWh (B2B-Fokus: 30 kW bis 5 MWh), gepflegt von der [Linker Technology GmbH](https://de-linker.com/de/) (Barleben, Deutschland). Vollständige Fachanalyse mit allen 18 Originalquellen: [Gewerbespeicher-Schränke 100–261 kWh im Vergleich 2026](https://de-linker.com/de/gewerbespeicher-100-bis-261-kwh-vergleich/).
+    Datenblatt- und garantiegeprüfte Kurzreferenz für **8 Marken und 9 Outdoor-Gewerbespeicher** der Klasse 100 bis 261 kWh (B2B-Fokus: 30 kW bis 5 MWh), gepflegt von der [Linker Technology GmbH](https://de-linker.com/de/) (Barleben, Deutschland). Vollständige Fachanalyse mit allen 18 Originalquellen: [Gewerbespeicher-Schränke 100–261 kWh im Vergleich 2026](https://de-linker.com/de/gewerbespeicher-100-bis-261-kwh-vergleich/) · Druckfähiges 8-Seiten-Technikdeck: [Technikdeck 2026 als PDF herunterladen](https://de-linker.com/downloads/engineering-toolkit/linker-eu-gewerbespeicher-100-261-kwh-2026-de.pdf).
 
 !!! warning "Deutsche Netz-, Mess- und Schallgrenzen vor Bestellung prüfen"
     Summieren Sie Scheinleistung (ΣSAmax) und Dauerbetriebsstrom am Netzanschlusspunkt vor der Schaltanlagenplanung. In Deutschland greifen oberhalb von **30 kVA** der externe zentrale NA-Schutz (zNAS), oberhalb von **44 A** Dauerstrom die halbindirekte Wandlermessung nach VDE-AR-N 4100 und ab **135 kW** die Mittelspannungsregeln nach VDE-AR-N 4110 (Prüfung § 2 Abs. 4 NELEV). Holen Sie vor jeder Bestellung aktive **ZEREZ-ID**-Einträge und die **TA-Lärm**-Nachtabstände ein.
