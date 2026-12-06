@@ -35,6 +35,8 @@ nav:
   - C&I Inverter-Battery Compatibility: inverter-battery-compatibility.md
   - 100-261 kWh Outdoor Cabinets (EN): ci-battery-cabinets-100-261-kwh-en.md
   - Gewerbespeicher 100-261 kWh (DE): gewerbespeicher-100-261-kwh-de.md
+  - ZEREZ-ID & NELEV Sec 4 Guide (EN): zerez-id-nelev-compliance-en.md
+  - ZEREZ-ID & NELEV § 4 Leitfaden (DE): zerez-id-nelev-leitfaden-de.md
 
 plugins:
   - search
@@ -55,3 +57,6 @@ plugins:
         Commercial Cabinet Benchmarks (100-261 kWh):
           - ci-battery-cabinets-100-261-kwh-en.md: Datasheet-verified EN quick reference for 8 brands / 9 European 100-261 kWh outdoor C&I battery cabinets (50 kW 4h runtime, TA Laerm, warranties, VDE 4105/4110)
           - gewerbespeicher-100-261-kwh-de.md: Datenblattgepruefte DE-Kurzreferenz zu 8 Marken / 9 Outdoor-Gewerbespeichern 100-261 kWh (50-kW-Laufzeit, TA Laerm, Garantien, VDE 4105/4110)
+        Grid Compliance & ZEREZ-ID Reference (NELEV Sec 4):
+          - zerez-id-nelev-compliance-en.md: German NELEV Sec 4 ZEREZ-ID verification workflow, syntax pre-check, VDE-AR-N 4105/4110 E.1-E.8 mapping, and 12-series/50-SKU certificate matrix (EN)
+          - zerez-id-nelev-leitfaden-de.md: Deutscher Leitfaden zu ZEREZ-ID und NELEV Paragraph 4 mit Vorabpruefung, VDE-AR-N-4105/4110-Formularzuordnung (E.1-E.8) und 12-Serien/50-SKU-Zertifikatsmatrix (DE)
