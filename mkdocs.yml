@@ -37,6 +37,8 @@ nav:
   - Gewerbespeicher 100-261 kWh (DE): gewerbespeicher-100-261-kwh-de.md
   - ZEREZ-ID & NELEV Sec 4 Guide (EN): zerez-id-nelev-compliance-en.md
   - ZEREZ-ID & NELEV § 4 Leitfaden (DE): zerez-id-nelev-leitfaden-de.md
+  - EnWG § 14a & Solarspitzengesetz Guide (EN): enwg-14a-solarspitzengesetz-en.md
+  - EnWG § 14a & Solarspitzengesetz Leitfaden (DE): enwg-14a-solarspitzengesetz-de.md
 
 plugins:
   - search
@@ -60,3 +62,6 @@ plugins:
         Grid Compliance & ZEREZ-ID Reference (NELEV Sec 4):
           - zerez-id-nelev-compliance-en.md: German NELEV Sec 4 ZEREZ-ID verification workflow, syntax pre-check, VDE-AR-N 4105/4110 E.1-E.8 mapping, and 12-series/50-SKU certificate matrix (EN)
           - zerez-id-nelev-leitfaden-de.md: Deutscher Leitfaden zu ZEREZ-ID und NELEV Paragraph 4 mit Vorabpruefung, VDE-AR-N-4105/4110-Formularzuordnung (E.1-E.8) und 12-Serien/50-SKU-Zertifikatsmatrix (DE)
+        EnWG Sec 14a & Solarspitzengesetz Reference:
+          - enwg-14a-solarspitzengesetz-en.md: German EnWG Sec 14a (> 4.2 kW trigger, Sec 4.5.2 commercial floor, Modules 1-3, RLM) and Solarspitzengesetz (Sec 9 EEG 60% cap, Sec 51 negative prices, iMSys/Steuerbox-EMS wiring) engineering guide (EN)
+          - enwg-14a-solarspitzengesetz-de.md: Deutscher Praxisleitfaden zu EnWG Paragraph 14a (> 4,2 kW, Module 1-3, RLM) und Solarspitzengesetz (60-%-Grenze, Negativpreise, iMSys/Steuerbox-EMS-Kopplung) (DE)
