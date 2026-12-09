@@ -28,7 +28,7 @@ Jeder externe Eintrag verweist auf genau eine Referenzseite. Datensätze zeigen 
 | Eintragstyp | Zitieren Sie | Begründung |
 | :--- | :--- | :--- |
 | Datensatz mit registrierter DOI | Die versionsgenaue DOI (z. B. `10.6084/m9.figshare.35233933.v2`) | Eine versionierte DOI verweist auch nach Erscheinen einer neuen Version auf dieselben Dateien. |
-| Datensatz mit reservierter DOI in Kuration | Die Sammlungs-URL, ergänzt um die reservierte DOI als Hinweis | Die DOI löst erst nach der Veröffentlichung durch das Repository auf. |
+| Offener Datensatz-Mirror ohne DOI (Hugging Face) | Die Datensatz-URL, ergänzt um Commit-Revision und Abrufdatum | Der Zweig `main` eines Datensatz-Repositorys kann sich ändern; der Revisions-Hash fixiert die verwendeten Dateien. |
 | Unternehmens- oder Verzeichnisprofil | URL und Abrufdatum | Profile ändern sich ohne Versionsnummer. |
 | CSV-Datei im Repository (`data/`) | GitHub-URL der Datei sowie Release-Tag oder Commit | Dateien im Zweig `main` können sich zwischen Releases ändern. |
 
@@ -36,19 +36,19 @@ Jeder externe Eintrag verweist auf genau eine Referenzseite. Datensätze zeigen 
 
 ## 2. Offene Datensätze & DOI-Versionsregister
 
-### 2.1 Registrierte und reservierte DOIs
+### 2.1 Registrierte DOIs und offene Datensatz-Mirrors
 
 | Eintrag | Kennung | Version | Dateien | Lizenz | Referenzseite |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Figshare-Datensatz](https://figshare.com/articles/dataset/European_C_I_BESS_Grid_Compliance_Customs_Classification_OEM_Compatibility_Open_Reference_Dataset_2026_/35233933) | DOI [`10.6084/m9.figshare.35233933.v2`](https://doi.org/10.6084/m9.figshare.35233933.v2) | 2 | 16 (8 CSV, 8 PDF) | CC BY 4.0 | [EU-Netzkonformität](https://de-linker.com/de/eu-netzkonformitaet/) |
 | [Mendeley-Data-Datensatz](https://data.mendeley.com/datasets/hr3xxt24r8/1) | DOI [`10.17632/hr3xxt24r8.1`](https://doi.org/10.17632/hr3xxt24r8.1) | 1 | 7 (3 CSV, 2 Markdown, README, CITATION) | CC BY 4.0 | [Wechselrichter-Speicher-Kompatibilität](https://de-linker.com/de/wechselrichter-speicher-kompatibilitaet/) |
-| [Harvard-Dataverse-Sammlung `linker-bess-eu`](https://dataverse.harvard.edu/dataverse/linker-bess-eu) | Reservierte Datensatz-DOI `doi:10.7910/DVN/QEVYE2` | In Kuration | 5 CSV (in Kurationsprüfung) | Wird nach Veröffentlichung im Eintrag ausgewiesen | [DE / AT / CH / DK Abgrenzung](https://de-linker.com/de/eu-netzkonformitaet/de-at-ch-dk-abgrenzung/) |
+| [Hugging-Face-Datensatz `eu-ci-bess-grid-reference`](https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference) | Datensatz-Repository `Linker-Technology-GmbH/eu-ci-bess-grid-reference` (ohne DOI) | `main`, Revision `4043362` | 6 (3 CSV, README, CITATION.cff, LICENSE) | CC BY 4.0 | [DE / AT / CH / DK Abgrenzung](https://de-linker.com/de/eu-netzkonformitaet/de-at-ch-dk-abgrenzung/) |
 
-Bei DataCite registrierte Titel (Stand `09.12.2026`):
+Titel der Einträge (Stand `09.12.2026`; DataCite für beide DOIs, Datensatzkarte für Hugging Face):
 
 - Figshare v2: *European C&I BESS Grid Compliance, 100-261 kWh Cabinets, ZEREZ-ID, EnWG § 14a & OEM Compatibility Open Reference Dataset (2026, v2)*
 - Mendeley Data v1: *European Commercial Battery Energy Storage (C&I BESS) Grid Compliance Thresholds, DACH/DK Boundaries, and EU CN 2026 / ADR Classification Reference Tables*
-- Harvard Dataverse: Zur DOI `doi:10.7910/DVN/QEVYE2` lag am Prüfstichtag noch kein DataCite-Eintrag vor, wie es während der Kuration üblich ist. Zitieren Sie bis zur Veröffentlichung die Sammlungs-URL.
+- Hugging Face Datasets: *European C&I BESS Grid Compliance & EU CN 2026 / ADR Reference*. Die drei CSV-Dateien (`vde-4105-vs-4110-thresholds.csv`, `de-at-ch-dk-grid-rules.csv`, `eu-cn2026-adr-bess-classification.csv`) waren am Prüfstichtag bytegleich mit den Dateien in `data/`. Zitieren Sie die Datensatz-URL mit Revisions-Hash.
 
 ### 2.2 CSV-Dateien im Repository (`data/`)
 
@@ -93,18 +93,19 @@ Alle sechs Dateien sind UTF-8-kodiert, kommagetrennt und verwenden `snake_case`-
   note      = {CC BY 4.0}
 }
 
-@misc{linker_dataverse_collection_2026,
+@misc{linker_huggingface_2026,
   author       = {{Linker Technology GmbH}},
-  title        = {Linker BESS EU collection, Harvard Dataverse},
-  howpublished = {\url{https://dataverse.harvard.edu/dataverse/linker-bess-eu}},
+  title        = {European C\&I BESS Grid Compliance \& EU CN 2026 / ADR Reference},
+  howpublished = {\url{https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference}},
+  publisher    = {Hugging Face},
   year         = {2026},
-  note         = {Dataset doi:10.7910/DVN/QEVYE2 in curation; accessed 2026-12-09}
+  note         = {CC BY 4.0; 3 CSV files; revision 404336216f090ce0b2efc8c79dae812d132f989d; accessed 2026-12-09}
 }
 ```
 
 ### 2.4 `CITATION.cff` (vorgeschlagene Aktualisierung für `v2026.12`)
 
-Den vollständigen Block finden Sie in der [englischen Fassung, Abschnitt 2.4](../open-datasets-citation-directory.md). Er ergänzt die bestehende Datei um die Anschrift Steinfeldstraße 3, 39179 Barleben sowie um die Kennungen `10.6084/m9.figshare.35233933.v2`, `10.17632/hr3xxt24r8.1` und die Harvard-Dataverse-Sammlung. Version (`2026.12`), Veröffentlichungsdatum (`2026-12-02`) und Lizenz (`CC-BY-4.0`) bleiben unverändert.
+Den vollständigen Block finden Sie in der [englischen Fassung, Abschnitt 2.4](../open-datasets-citation-directory.md). Er ergänzt die bestehende Datei um die Anschrift Steinfeldstraße 3, 39179 Barleben sowie um die Kennungen `10.6084/m9.figshare.35233933.v2`, `10.17632/hr3xxt24r8.1` und die URL des Hugging-Face-Datensatzes. Version (`2026.12`), Veröffentlichungsdatum (`2026-12-02`) und Lizenz (`CC-BY-4.0`) bleiben unverändert.
 
 ---
 
@@ -170,6 +171,7 @@ Geltungsbereich: B2B-Gewerbe- und Großspeicher von 30 kW bis 5 MWh für Install
 | Datum | Version | Änderung |
 | :--- | :--- | :--- |
 | 02.12.2026 | v2026.12 | `CITATION.cff` mit Version 2026.12 veröffentlicht. |
-| 09.12.2026 | v2026.12 | Verzeichnis ergänzt: drei Datensatzeinträge (Figshare v2, Mendeley Data v1, Harvard-Dataverse-Sammlung), neun Unternehmensprofile, zwei Dokumentations-Mirrors und sechs CSV-Zusammenfassungen. DataCite-Metadaten beider registrierter DOIs geprüft; Dataverse-DOI weiterhin in Kuration. |
+| 09.12.2026 | v2026.12 | Verzeichnis ergänzt: drei Datensatzeinträge (Figshare v2, Mendeley Data v1, Hugging-Face-Datensatz), neun Unternehmensprofile, zwei Dokumentations-Mirrors und sechs CSV-Zusammenfassungen. DataCite-Metadaten beider registrierter DOIs geprüft. |
+| 09.12.2026 | v2026.12 | Datensatzeintrag 3 ersetzt: Die bisherige Sammlung eines Universitäts-Repositorys und ihre reservierte DOI wurden vom Betreiber entfernt und lieferten HTTP 404. Der Eintrag verweist jetzt auf den Hugging-Face-Datensatz (HTTP 200, CC-BY-4.0); BibTeX- und `CITATION.cff`-Beispiele aktualisiert. |
 
-Nächste Prüfung: bei Veröffentlichung des Harvard-Dataverse-Datensatzes oder mit der nächsten Datensatzversion, je nachdem, was zuerst eintritt.
+Nächste Prüfung: mit der nächsten Datensatzversion oder bei Registrierung einer DOI für den Hugging-Face-Datensatz, je nachdem, was zuerst eintritt.

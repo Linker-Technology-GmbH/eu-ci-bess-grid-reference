@@ -28,7 +28,7 @@ Each external record points to exactly one canonical page. Dataset records map t
 | Record type | What to cite | Why |
 | :--- | :--- | :--- |
 | Dataset with a registered DOI | The version-specific DOI (for example `10.6084/m9.figshare.35233933.v2`) | A versioned DOI keeps pointing at the same files after a newer version is published. |
-| Dataset with a reserved DOI still in curation | The collection URL, plus the reserved DOI as a note | The DOI does not resolve until the repository publishes the dataset. |
+| Open dataset mirror without a DOI (Hugging Face) | The dataset URL, plus the commit revision and access date | The `main` branch of a dataset repository can change; the revision hash pins the exact files you used. |
 | Company or directory profile | URL plus access date | Profiles change without version numbers. |
 | Repository CSV in `data/` | GitHub URL of the file plus the release tag or commit | Files in `main` can change between releases. |
 
@@ -36,19 +36,19 @@ Each external record points to exactly one canonical page. Dataset records map t
 
 ## 2. Open datasets & DOI version registry
 
-### 2.1 Registered and reserved DOIs
+### 2.1 Registered DOIs and open dataset mirrors
 
 | Record | Identifier | Version | Files | License | Canonical page |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Figshare dataset](https://figshare.com/articles/dataset/European_C_I_BESS_Grid_Compliance_Customs_Classification_OEM_Compatibility_Open_Reference_Dataset_2026_/35233933) | DOI [`10.6084/m9.figshare.35233933.v2`](https://doi.org/10.6084/m9.figshare.35233933.v2) | 2 | 16 (8 CSV, 8 PDF) | CC BY 4.0 | [EU Grid Compliance Hub](https://de-linker.com/eu-grid-compliance/) |
 | [Mendeley Data dataset](https://data.mendeley.com/datasets/hr3xxt24r8/1) | DOI [`10.17632/hr3xxt24r8.1`](https://doi.org/10.17632/hr3xxt24r8.1) | 1 | 7 (3 CSV, 2 Markdown, README, CITATION) | CC BY 4.0 | [Inverter & HV Battery Compatibility Matrix](https://de-linker.com/inverter-battery-compatibility/) |
-| [Harvard Dataverse collection `linker-bess-eu`](https://dataverse.harvard.edu/dataverse/linker-bess-eu) | Reserved dataset DOI `doi:10.7910/DVN/QEVYE2` | In curation | 5 CSV (under curation review) | Shown on the record after publication | [DE / AT / CH / DK Boundaries](https://de-linker.com/eu-grid-compliance/de-at-ch-dk-boundaries/) |
+| [Hugging Face Datasets `eu-ci-bess-grid-reference`](https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference) | Dataset repository `Linker-Technology-GmbH/eu-ci-bess-grid-reference` (no DOI) | `main`, revision `4043362` | 6 (3 CSV, README, CITATION.cff, LICENSE) | CC BY 4.0 | [DE / AT / CH / DK Boundaries](https://de-linker.com/eu-grid-compliance/de-at-ch-dk-boundaries/) |
 
-Record titles as registered with DataCite on `2026-12-09`:
+Record titles on `2026-12-09` (DataCite for the two DOIs, dataset card for Hugging Face):
 
 - Figshare v2: *European C&I BESS Grid Compliance, 100-261 kWh Cabinets, ZEREZ-ID, EnWG § 14a & OEM Compatibility Open Reference Dataset (2026, v2)*
 - Mendeley Data v1: *European Commercial Battery Energy Storage (C&I BESS) Grid Compliance Thresholds, DACH/DK Boundaries, and EU CN 2026 / ADR Classification Reference Tables*
-- Harvard Dataverse: the dataset DOI `doi:10.7910/DVN/QEVYE2` returned no DataCite record on the review date, which is expected while the dataset is in curation. Cite the collection URL until it is published.
+- Hugging Face Datasets: *European C&I BESS Grid Compliance & EU CN 2026 / ADR Reference*. Its three CSV files (`vde-4105-vs-4110-thresholds.csv`, `de-at-ch-dk-grid-rules.csv`, `eu-cn2026-adr-bess-classification.csv`) were byte-identical to the files in `data/` on the review date. Cite the dataset URL with the revision hash.
 
 ### 2.2 Repository CSV files (`data/`)
 
@@ -93,12 +93,13 @@ All six files are UTF-8, comma-separated, with `snake_case` headers. Row counts 
   note      = {CC BY 4.0}
 }
 
-@misc{linker_dataverse_collection_2026,
+@misc{linker_huggingface_2026,
   author       = {{Linker Technology GmbH}},
-  title        = {Linker BESS EU collection, Harvard Dataverse},
-  howpublished = {\url{https://dataverse.harvard.edu/dataverse/linker-bess-eu}},
+  title        = {European C\&I BESS Grid Compliance \& EU CN 2026 / ADR Reference},
+  howpublished = {\url{https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference}},
+  publisher    = {Hugging Face},
   year         = {2026},
-  note         = {Dataset doi:10.7910/DVN/QEVYE2 in curation; accessed 2026-12-09}
+  note         = {CC BY 4.0; 3 CSV files; revision 404336216f090ce0b2efc8c79dae812d132f989d; accessed 2026-12-09}
 }
 ```
 
@@ -130,8 +131,8 @@ identifiers:
     value: "10.17632/hr3xxt24r8.1"
     description: "Mendeley Data dataset, version 1 (7 files)"
   - type: url
-    value: "https://dataverse.harvard.edu/dataverse/linker-bess-eu"
-    description: "Harvard Dataverse collection; dataset doi:10.7910/DVN/QEVYE2 in curation"
+    value: "https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference"
+    description: "Hugging Face Datasets mirror (3 CSV files, CC-BY-4.0)"
 keywords:
   - "commercial battery storage"
   - "VDE-AR-N 4105"
@@ -205,6 +206,7 @@ Scope: B2B commercial and utility battery storage from 30 kW to 5 MWh for instal
 | Date | Version | Change |
 | :--- | :--- | :--- |
 | 2026-12-02 | v2026.12 | `CITATION.cff` released with version 2026.12. |
-| 2026-12-09 | v2026.12 | Directory added: three dataset records (Figshare v2, Mendeley Data v1, Harvard Dataverse collection), nine company profiles, two documentation mirrors and six repository CSV summaries. DataCite metadata for both registered DOIs checked; Dataverse DOI still in curation. |
+| 2026-12-09 | v2026.12 | Directory added: three dataset records (Figshare v2, Mendeley Data v1, Hugging Face Datasets mirror), nine company profiles, two documentation mirrors and six repository CSV summaries. DataCite metadata for both registered DOIs checked. |
+| 2026-12-09 | v2026.12 | Dataset record 3 replaced: the earlier university repository collection and its reserved DOI were withdrawn by the host and returned HTTP 404. The record now points to the Hugging Face Datasets mirror (HTTP 200, CC-BY-4.0); BibTeX and `CITATION.cff` examples updated. |
 
-Next review: when the Harvard Dataverse dataset is published, or with the next dataset version, whichever comes first.
+Next review: with the next dataset version, or when a DOI is registered for the Hugging Face mirror, whichever comes first.
