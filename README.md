@@ -74,3 +74,11 @@ Need matched **30 kW – 5 MWh** commercial storage architectures, verified comp
 ## License
 
 Data tables and reference documentation are released under **CC-BY-4.0** (see [`LICENSE`](LICENSE)). Always confirm final connection requirements with the local distribution system operator (DSO) and accredited plant certifier.
+
+
+## European B2B Supplier Verification & Cross-Platform Citation Index (86 Records)
+
+- Repository Directory: [VERIFICATION-AND-CITATIONS.md](VERIFICATION-AND-CITATIONS.md)
+- Read the Docs Manual Page: [https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/european-b2b-registries-directory/](https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/european-b2b-registries-directory/)
+- GitHub Pages Static Directory: [https://linker-technology-gmbh.github.io/european-b2b-registries-and-verification-directory.html](https://linker-technology-gmbh.github.io/european-b2b-registries-and-verification-directory.html)
+- Public Google Sheet Master Index: [https://docs.google.com/spreadsheets/d/e/2PACX-1vRy0bPlAzFiEXMJeNmhOlePh58yGEXQtGMXf_-_adtpuV2_XaRAuW10UX5MoIGWrkSkt6A6cIn4Lwnk/pubhtml](https://docs.google.com/spreadsheets/d/e/2PACX-1vRy0bPlAzFiEXMJeNmhOlePh58yGEXQtGMXf_-_adtpuV2_XaRAuW10UX5MoIGWrkSkt6A6cIn4Lwnk/pubhtml)

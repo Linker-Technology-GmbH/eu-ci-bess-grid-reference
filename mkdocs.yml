@@ -41,6 +41,7 @@ nav:
   - EnWG § 14a & Solarspitzengesetz Leitfaden (DE): enwg-14a-solarspitzengesetz-de.md
   - Open Datasets & Citation Directory (EN): open-datasets-citation-directory.md
   - Offene Datensätze & Quellenverzeichnis (DE): de/offene-datensaetze-quellenverzeichnis.md
+  - European B2B Registries & Verification Index (86): european-b2b-registries-directory.md
 
 plugins:
   - search
@@ -70,3 +71,4 @@ plugins:
         Open Datasets, DOIs & Citation Directory:
           - open-datasets-citation-directory.md: Registry of Figshare v2 (DOI 10.6084/m9.figshare.35233933.v2), Mendeley Data v1 (DOI 10.17632/hr3xxt24r8.1) and Hugging Face Datasets records, six repository CSV summaries, BibTeX and CITATION.cff, nine verified company profiles and engineering PDF toolkits (EN)
           - de/offene-datensaetze-quellenverzeichnis.md: Verzeichnis der offenen Datensaetze und DOIs (Figshare v2, Mendeley Data v1, Hugging Face Datasets), sechs CSV-Zusammenfassungen, BibTeX, neun gepruefte Unternehmensprofile und Engineering-PDFs (DE)
+          - european-b2b-registries-directory.md: Consolidated 86-record European B2B commercial registries (HRB 33824), academic DOIs, open datasets, and public Google Sheet verification directory (EN/DE)
