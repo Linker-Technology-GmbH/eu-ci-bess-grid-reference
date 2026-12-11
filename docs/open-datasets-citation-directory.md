@@ -1,5 +1,7 @@
 # Open Datasets, DOI Registry & External Citation Directory (2026)
 
+[English site directory](https://de-linker.com/sitemap/) · [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/)
+
 **Version:** `v2026.12` | **Reviewed:** `2026-12-09` | **License:** CC-BY-4.0 | **Maintainer:** [Linker Technology GmbH](https://de-linker.com/about/) | **Deutsche Fassung:** [Offene Datensätze & Quellenverzeichnis](de/offene-datensaetze-quellenverzeichnis.md)
 
 !!! note "What this directory covers"

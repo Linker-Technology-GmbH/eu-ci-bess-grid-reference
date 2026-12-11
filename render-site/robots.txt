@@ -19,4 +19,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://de-linker.onrender.com/sitemap.xml
+Sitemap: https://de-linker.surge.sh/sitemap.xml

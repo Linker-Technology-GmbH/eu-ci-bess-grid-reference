@@ -1,5 +1,7 @@
 # Offene Datensätze, DOI-Register & externes Quellenverzeichnis (2026)
 
+[Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/) · [Englisches Seitenverzeichnis](https://de-linker.com/sitemap/)
+
 **Version:** `v2026.12` | **Prüfstand:** `09.12.2026` | **Lizenz:** CC-BY-4.0 | **Herausgeber:** [Linker Technology GmbH](https://de-linker.com/de/ueber-uns/) | **English version:** [Open Datasets & Citation Directory](../open-datasets-citation-directory.md)
 
 !!! note "Inhalt dieses Verzeichnisses"

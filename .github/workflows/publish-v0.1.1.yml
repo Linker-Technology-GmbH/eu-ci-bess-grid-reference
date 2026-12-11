@@ -1,0 +1,58 @@
+name: Publish v0.1.1 reference release
+on:
+  push:
+    tags:
+      - v0.1.1
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Chester John
+      GIT_AUTHOR_EMAIL: chester@de-linker.com
+      GIT_COMMITTER_NAME: Chester John
+      GIT_COMMITTER_EMAIL: chester@de-linker.com
+      RELEASE_TITLE: "v0.1.1: 206 Verified European B2B & Grid-Compliance Records + Bilingual HTML Site Directories"
+      RELEASE_NOTES: |
+        This release brings the source directory to 206 records in four groups: 51 datasets and software references, 55 commercial register entries, 85 engineering publications and 15 sizing tools or software directories. The existing notebook path now serves the executed 206-record edition.
+
+        ## Bilingual site directories
+
+        - [English site directory](https://de-linker.com/sitemap/)
+        - [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/)
+
+        ## Model compatibility by manufacturer
+
+        - [GoodWe compatibility (EN)](https://de-linker.com/inverter-battery-compatibility/goodwe/)
+        - [GoodWe Kompatibilität (DE)](https://de-linker.com/de/wechselrichter-speicher-kompatibilitaet/goodwe/)
+        - [SAJ compatibility (EN)](https://de-linker.com/inverter-battery-compatibility/saj/)
+        - [SAJ Kompatibilität (DE)](https://de-linker.com/de/wechselrichter-speicher-kompatibilitaet/saj/)
+        - [Pylontech compatibility (EN)](https://de-linker.com/inverter-battery-compatibility/pylontech/)
+        - [Pylontech Kompatibilität (DE)](https://de-linker.com/de/wechselrichter-speicher-kompatibilitaet/pylontech/)
+
+        ## Regional verification portals
+
+        - [GitHub Pages](https://linker-technology-gmbh.github.io/european-b2b-registries-and-verification-directory.html)
+        - [Cloudflare Pages (DE)](https://de-linker.pages.dev/europaeisches-b2b-unternehmensregister-und-quellenverzeichnis.html)
+        - [Netlify](https://linker-eu-bess-grid.netlify.app/european-b2b-registries-and-verification-directory.html)
+        - [Codeberg Pages](https://linker-technology.codeberg.page/european-b2b-registries-and-verification-directory.html)
+        - [Surge](https://de-linker.surge.sh/european-b2b-registries-and-verification-directory.html)
+        - [Cloudflare Worker](https://eu-bess-grid-mcp.srchesterjohn.workers.dev/european-b2b-registries-and-verification-directory.html)
+        - [Hugging Face Static Space](https://linker-technology-gmbh-eu-ci-bess-compliance-navigator.static.hf.space/european-b2b-registries-and-verification-directory.html)
+
+        [Go package documentation](https://pkg.go.dev/github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference@v0.1.1/bessgrid) · [Read the Docs engineering manual](https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/)
+    steps:
+      - name: Publish the verified reference tag
+        shell: bash
+        run: |
+          if gh release view v0.1.1 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            exit 0
+          fi
+          printf '%s\n' "$RELEASE_NOTES" > "$RUNNER_TEMP/release-notes.md"
+          gh release create v0.1.1 --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "$RELEASE_TITLE" --notes-file "$RUNNER_TEMP/release-notes.md"
