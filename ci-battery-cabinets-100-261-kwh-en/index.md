@@ -249,7 +249,7 @@ Linker Technology GmbH supports European solar installers, EPC contractors, and 
 
 - **Full 8-Brand Benchmark Article:** [de-linker.com/commercial-battery-storage-cabinet-100-261-kwh-europe/](https://de-linker.com/commercial-battery-storage-cabinet-100-261-kwh-europe/)
 - **Commercial Storage Integration Hub:** [de-linker.com/solution/commercial-storage/](https://de-linker.com/solution/commercial-storage/)
-- **Written Project Quotation Form:** [de-linker.com/contact/?intent=offer](https://de-linker.com/contact/?intent=offer)
+- **Written Project Quotation Form:** [de-linker.com/contact/?intent=offer](https://de-linker.com/contact/)
 - **Direct Engineering Email:** [chester@de-linker.com](mailto:chester@de-linker.com) ([Chester John](https://de-linker.com/about/chester-john/))
 - **WhatsApp Business:** [+86 133 1289 2178](https://wa.me/8613312892178)
 

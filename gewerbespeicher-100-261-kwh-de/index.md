@@ -249,7 +249,7 @@ Die Linker Technology GmbH unterstützt europäische Fachbetriebe, EPCs und gewe
 
 - **Vollständiger 8-Marken-Vergleich (DE):** [de-linker.com/de/gewerbespeicher-100-bis-261-kwh-vergleich/](https://de-linker.com/de/gewerbespeicher-100-bis-261-kwh-vergleich/)
 - **Gewerbespeicher-Lösungen (DE):** [de-linker.com/de/loesung/gewerbespeicher/](https://de-linker.com/de/loesung/gewerbespeicher/)
-- **Schriftliches Projektangebot anfordern:** [de-linker.com/de/kontakt/?intent=offer](https://de-linker.com/de/kontakt/?intent=offer)
+- **Schriftliches Projektangebot anfordern:** [de-linker.com/de/kontakt/?intent=offer](https://de-linker.com/de/kontakt/)
 - **Direkter Engineering-Kontakt:** [chester@de-linker.com](mailto:chester@de-linker.com) ([Chester John](https://de-linker.com/de/ueber-uns/chester-john/))
 - **WhatsApp Business:** [+86 133 1289 2178](https://wa.me/8613312892178)
 

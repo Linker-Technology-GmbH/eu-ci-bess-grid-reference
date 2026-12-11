@@ -1,5 +1,7 @@
 # Open Datasets, DOI Registry & External Citation Directory (2026)
 
+[235 public records](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/european-b2b-registries-directory/index.md) in four groups. [English site directory](https://de-linker.com/sitemap/) · [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/)
+
 [English site directory](https://de-linker.com/sitemap/) · [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/)
 
 **Version:** `v2026.12` | **Reviewed:** `2026-12-09` | **License:** CC-BY-4.0 | **Maintainer:** [Linker Technology GmbH](https://de-linker.com/about/) | **Deutsche Fassung:** [Offene Datensätze & Quellenverzeichnis](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/de/offene-datensaetze-quellenverzeichnis/index.md)
@@ -30,7 +32,7 @@ Each external record points to exactly one canonical page. Dataset records map t
 
 | Record type                                      | What to cite                                                             | Why                                                                                                    |
 | ------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
-| Dataset with a registered DOI                    | The version-specific DOI (for example `10.6084/m9.figshare.35233933.v2`) | A versioned DOI keeps pointing at the same files after a newer version is published.                   |
+| Dataset with a registered DOI                    | The version-specific DOI (for example `10.6084/m9.figshare.35233933.v3`) | A versioned DOI keeps pointing at the same files after a newer version is published.                   |
 | Open dataset mirror without a DOI (Hugging Face) | The dataset URL, plus the commit revision and access date                | The `main` branch of a dataset repository can change; the revision hash pins the exact files you used. |
 | Company or directory profile                     | URL plus access date                                                     | Profiles change without version numbers.                                                               |
 | Repository CSV in `data/`                        | GitHub URL of the file plus the release tag or commit                    | Files in `main` can change between releases.                                                           |
@@ -43,13 +45,13 @@ ______________________________________________________________________
 
 | Record                                                                                                                                                                     | Identifier                                                                               | Version                    | Files                                    | License   | Canonical page                                                                                      |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | -------------------------- | ---------------------------------------- | --------- | --------------------------------------------------------------------------------------------------- |
-| [Figshare dataset](https://figshare.com/articles/dataset/European_C_I_BESS_Grid_Compliance_Customs_Classification_OEM_Compatibility_Open_Reference_Dataset_2026_/35233933) | DOI [`10.6084/m9.figshare.35233933.v2`](https://doi.org/10.6084/m9.figshare.35233933.v2) | 2                          | 16 (8 CSV, 8 PDF)                        | CC BY 4.0 | [EU Grid Compliance Hub](https://de-linker.com/eu-grid-compliance/)                                 |
+| [Figshare dataset](https://figshare.com/articles/dataset/European_C_I_BESS_Grid_Compliance_Customs_Classification_OEM_Compatibility_Open_Reference_Dataset_2026_/35233933) | DOI [`10.6084/m9.figshare.35233933.v3`](https://doi.org/10.6084/m9.figshare.35233933.v3) | 3                          | 19                                       | CC BY 4.0 | [EU Grid Compliance Hub](https://de-linker.com/eu-grid-compliance/)                                 |
 | [Mendeley Data dataset](https://data.mendeley.com/datasets/hr3xxt24r8/1)                                                                                                   | DOI [`10.17632/hr3xxt24r8.1`](https://doi.org/10.17632/hr3xxt24r8.1)                     | 1                          | 7 (3 CSV, 2 Markdown, README, CITATION)  | CC BY 4.0 | [Inverter & HV Battery Compatibility Matrix](https://de-linker.com/inverter-battery-compatibility/) |
 | [Hugging Face Datasets `eu-ci-bess-grid-reference`](https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference)                                      | Dataset repository `Linker-Technology-GmbH/eu-ci-bess-grid-reference` (no DOI)           | `main`, revision `4043362` | 6 (3 CSV, README, CITATION.cff, LICENSE) | CC BY 4.0 | [DE / AT / CH / DK Boundaries](https://de-linker.com/eu-grid-compliance/de-at-ch-dk-boundaries/)    |
 
 Record titles on `2026-12-09` (DataCite for the two DOIs, dataset card for Hugging Face):
 
-- Figshare v2: *European C&I BESS Grid Compliance, 100-261 kWh Cabinets, ZEREZ-ID, EnWG § 14a & OEM Compatibility Open Reference Dataset (2026, v2)*
+- Figshare v3: *European C&I BESS Grid Compliance, 100-261 kWh Cabinets, ZEREZ-ID, EnWG § 14a & OEM Compatibility Open Reference Dataset (2026, v2)*
 - Mendeley Data v1: *European Commercial Battery Energy Storage (C&I BESS) Grid Compliance Thresholds, DACH/DK Boundaries, and EU CN 2026 / ADR Classification Reference Tables*
 - Hugging Face Datasets: *European C&I BESS Grid Compliance & EU CN 2026 / ADR Reference*. Its three CSV files (`vde-4105-vs-4110-thresholds.csv`, `de-at-ch-dk-grid-rules.csv`, `eu-cn2026-adr-bess-classification.csv`) were byte-identical to the files in `data/` on the review date. Cite the dataset URL with the revision hash.
 
@@ -76,9 +78,9 @@ All six files are UTF-8, comma-separated, with `snake_case` headers. Row counts 
                EnWG § 14a \& OEM Compatibility Open Reference Dataset (2026, v2)},
   publisher = {figshare},
   year      = {2026},
-  version   = {2},
-  doi       = {10.6084/m9.figshare.35233933.v2},
-  url       = {https://doi.org/10.6084/m9.figshare.35233933.v2},
+  version   = {3},
+  doi       = {10.6084/m9.figshare.35233933.v3},
+  url       = {https://doi.org/10.6084/m9.figshare.35233933.v3},
   note      = {CC BY 4.0}
 }
 
@@ -128,8 +130,8 @@ url: "https://de-linker.com/eu-grid-compliance/"
 repository-code: "https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference"
 identifiers:
   - type: doi
-    value: "10.6084/m9.figshare.35233933.v2"
-    description: "Figshare dataset, version 2 (16 files: 8 CSV, 8 PDF)"
+    value: "10.6084/m9.figshare.35233933.v3"
+    description: "Figshare dataset, version 3 (19 files)"
   - type: doi
     value: "10.17632/hr3xxt24r8.1"
     description: "Mendeley Data dataset, version 1 (7 files)"
