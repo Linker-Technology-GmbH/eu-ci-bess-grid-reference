@@ -205,3 +205,32 @@ category,name,url
 3_Engineering_Notes_Hubs,Hugging Face Static Edge Directory (202+ European Records),https://linker-technology-gmbh-eu-ci-bess-compliance-navigator.static.hf.space/european-b2b-registries-and-verification-directory.html
 1_Datasets_Specs_MCP,Hugging Face Dataset CSV: 202 Verified European B2B & Grid Records,https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference/blob/main/data/european-verification-directory-202-records.csv
 3_Engineering_Notes_Hubs,Hashnode: EnWG Section 14a & Solarspitzengesetz 60% Export Cap in Python,https://delinker.hashnode.dev/enwg-section-14a-solarspitzengesetz-midday-60-export-cap-absorption-bk6-22-300-grid-charge-floor-in-python
+1_Datasets_Specs_MCP,Google Sheets Published Master Matrix: European C&I BESS Verification Index,https://docs.google.com/spreadsheets/d/e/2PACX-1vRy0bPlAzFiEXMJeNmhOlePh58yGEXQtGMXf_-_adtpuV2_XaRAuW10UX5MoIGWrkSkt6A6cIn4Lwnk/pubhtml
+3_Engineering_Notes_Hubs,Google Docs Published Technical Reference (EN): 2026 EU C&I BESS Grid & OEM Verification,https://docs.google.com/document/d/e/2PACX-1vQ5oXMIBaUbHv_20uEZr3dhWdmZWl1xG2Moq2qEdAZ9r6RvkVPWaV1AbctGoSQz7QVdBRLyDG33SzDb/pub
+3_Engineering_Notes_Hubs,Google Docs Published Fachreferenz (DE): 2026 Gewerbespeicher-Netzkonformitaet & Quellenverzeichnis,https://docs.google.com/document/d/e/2PACX-1vQAMD2OpxRNzaZkvNMgbE6a9tzIH8DC6_Qq3uxfYpMPhSNJqrWE1Oh1hFXBkrfWnanN4jkwYArfriNu/pub
+3_Engineering_Notes_Hubs,Bitbucket Static Edge Portal: EU C&I BESS Grid Reference (EN),https://linker-technology.bitbucket.io/
+3_Engineering_Notes_Hubs,Bitbucket Static Edge Directory: European B2B Registries & References,https://linker-technology.bitbucket.io/european-b2b-registries-and-verification-directory.html
+3_Engineering_Notes_Hubs,SourceForge Project Web Portal: EU C&I BESS Grid Reference (EN),https://linker-eu-bess-grid.sourceforge.io/
+3_Engineering_Notes_Hubs,SourceForge Project Web Directory: European B2B Registries & References,https://linker-eu-bess-grid.sourceforge.io/european-b2b-registries-and-verification-directory.html
+3_Engineering_Notes_Hubs,Cloudflare Pages English Static Portal: EU C&I BESS Grid,https://eu-ci-bess-grid.pages.dev/
+3_Engineering_Notes_Hubs,Cloudflare Pages English Directory: European B2B Registries & References,https://eu-ci-bess-grid.pages.dev/european-b2b-registries-and-verification-directory.html
+3_Engineering_Notes_Hubs,Cloudflare Pages DACH Portal: Gewerbespeicher & EU-Netzkonformitaet (DE),https://de-linker-gewerbespeicher.pages.dev/
+3_Engineering_Notes_Hubs,Cloudflare Pages DACH Directory: Unternehmensregister & Quellenverzeichnis (DE),https://de-linker-gewerbespeicher.pages.dev/europaeisches-b2b-unternehmensregister-und-quellenverzeichnis.html
+3_Engineering_Notes_Hubs,Netlify DACH Static Portal: Gewerbespeicher & EU-Netzkonformitaet (DE),https://de-linker-gewerbespeicher.netlify.app/
+3_Engineering_Notes_Hubs,Netlify DACH Directory: Unternehmensregister & Quellenverzeichnis (DE),https://de-linker-gewerbespeicher.netlify.app/europaeisches-b2b-unternehmensregister-und-quellenverzeichnis.html
+3_Engineering_Notes_Hubs,Render Static Engineering Portal: European EPC & DACH Grid Compliance,https://de-linker.onrender.com/
+1_Datasets_Specs_MCP,GitHub Project Pages Engineering Docs: EU C&I BESS Grid Reference,https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/
+2_EU_DE_B2B_Registries,GitHub Project Pages: European B2B Registries Directory,https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/european-b2b-registries-directory/
+1_Datasets_Specs_MCP,GitHub Project Pages: Open Datasets & Academic Citation Directory (EN),https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/open-datasets-citation-directory/
+1_Datasets_Specs_MCP,GitHub Project Pages: Offene Datensaetze & Quellenverzeichnis (DE),https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/de/offene-datensaetze-quellenverzeichnis/
+3_Engineering_Notes_Hubs,GitHub Project Pages: VDE-AR-N 4105/4110/4120 Grid Thresholds,https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/eu-grid-standards/
+3_Engineering_Notes_Hubs,GitHub Project Pages: EnWG Section 14a & Solarspitzengesetz (EN),https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/enwg-14a-solarspitzengesetz-en/
+3_Engineering_Notes_Hubs,GitHub Project Pages: EnWG 14a & Solarspitzengesetz Leitfaden (DE),https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/enwg-14a-solarspitzengesetz-de/
+3_Engineering_Notes_Hubs,GitHub Project Pages: ZEREZ-ID & NELEV Section 4 Filing (EN),https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/zerez-id-nelev-compliance-en/
+3_Engineering_Notes_Hubs,GitHub Project Pages: ZEREZ-ID & NELEV Paragraph 4 Leitfaden (DE),https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/zerez-id-nelev-leitfaden-de/
+3_Engineering_Notes_Hubs,GitHub Project Pages: 100-261 kWh C&I Battery Cabinets Matrix (EN),https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/ci-battery-cabinets-100-261-kwh-en/
+3_Engineering_Notes_Hubs,GitHub Project Pages: Gewerbespeicher 100-261 kWh Vergleich (DE),https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/gewerbespeicher-100-261-kwh-de/
+1_Datasets_Specs_MCP,GitHub Project Pages: Validated OEM Inverter-Battery Compatibility,https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/inverter-battery-compatibility/
+1_Datasets_Specs_MCP,GitHub Project Pages: EU CN 2026 Tariff & ADR UN 3480/3536 Classification,https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/cn2026-adr-customs/
+1_Datasets_Specs_MCP,GitHub Project Pages Developer Portal: EU BESS Grid MCP & OpenAPI 3.1,https://linker-technology-gmbh.github.io/eu-bess-grid-mcp/
+2_EU_DE_B2B_Registries,GitHub Project Pages MCP Verification Directory,https://linker-technology-gmbh.github.io/eu-bess-grid-mcp/european-b2b-registries-and-verification-directory.html

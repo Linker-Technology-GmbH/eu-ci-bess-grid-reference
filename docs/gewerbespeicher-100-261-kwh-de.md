@@ -10,7 +10,7 @@ Unterhalb von 1 MWh ersetzen vorverdrahtete Outdoor-Schränke von 100 bis 261 kW
 
 Jedes System bindet über eine von drei elektrischen Topologien in Ihre Gewerbeverteilung ein: reine 400-V-AC-Kopplung bei Bestands-PV, ein All-in-One-DC-Hybridschrank für neue 30- bis 100-kWp-Dächer oder eine Split-Outdoor-DC-Architektur für 75 bis 125 kW mit wandmontierter USV-Umschaltung. Sämtliche Werte stammen aus aktuellen europäischen Datenblättern und Garantie-PDFs; fehlende Herstellerangaben sind transparent als **Nicht angegeben** gekennzeichnet.
 
-![Topologievergleich AC-gekoppelter Speicherschränke, All-in-One-DC-Hybride und Split-DC-Outdoor-Systeme](https://de-linker.com/wp-content/uploads/2026/12/ac-vs-dc-hybrid-split-ci-battery-cabinet-topology.webp)
+![Topologievergleich AC-gekoppelter Speicherschränke, All-in-One-DC-Hybride und Split-DC-Outdoor-Systeme](assets/ac-vs-dc-hybrid-split-ci-battery-cabinet-topology.webp)
 *Abbildung 1: Drei elektrische Kopplungspfade für europäische Outdoor-Gewerbespeicher von 100 bis 261 kWh. Quelle: [de-linker.com/de/loesung/gewerbespeicher/](https://de-linker.com/de/loesung/gewerbespeicher/).*
 
 ---
@@ -43,7 +43,7 @@ Die Nennkapazität auf dem Typenschild entspricht dem realen AC-Zählerausgang n
 | **SAJ 50K + 1× CB2** | 90,20 kWh | 72,8 kWh | 1,46 h / 1,38 h | Bis +3 CB2-Racks je Einheit; 2–10 CHS2 via eManager-C1 Pro |
 | **SAJ 50K + 2× CB2** | 180,40 kWh | 145,7 kWh | 2,91 h / 2,76 h | Mit 3× CB2: 270,6 kWh nutzbar (4,37 h brutto) |
 
-![Vergleich der realen 4-Stunden-Laufzeit bei 50 kW Last für europäische Gewerbespeicher](https://de-linker.com/wp-content/uploads/2026/12/commercial-battery-cabinet-50kw-4hour-runtime-comparison.webp)
+![Vergleich der realen 4-Stunden-Laufzeit bei 50 kW Last für europäische Gewerbespeicher](assets/commercial-battery-cabinet-50kw-4hour-runtime-comparison.webp)
 *Abbildung 2: Berechnete AC-Laufzeit bei 50 kW Dauerlast inklusive 2,7 kW Hilfsleistung. Quelle: [de-linker.com/de/gewerbespeicher-100-bis-261-kwh-vergleich/](https://de-linker.com/de/gewerbespeicher-100-bis-261-kwh-vergleich/).*
 
 *Praxishinweis:* Die zulässige Schrankanzahl sinkt im Ersatzstrombetrieb häufig stark (GoodWe ESA von 20 auf 2 bzw. 4 Einheiten; SolaX TRENE von 16 auf 6). Prüfen Sie die Insel-Parallelgrenze stets getrennt vom Netzparallelbetrieb.
@@ -61,7 +61,7 @@ Jede Erhöhung des Schalldruckpegels um 10 dB verdreifacht näherungsweise den F
 | **75 dB** | Pylontech OPTIM US L260-OMNI (EU-Handbuch V1.0) | 18 m / **32 m** / 56 m | 2.900 kg auf schmalster 1,24-m²-Fläche (950 × 1.300 mm); Sockel ≥300 mm | C5-Küstenklasse im vorliegenden Datenblatt nicht angegeben |
 | **dB nicht angegeben** | SAJ CHS2 + CB2 (HVAC ohne Glykol), SolaX TRENE (Flüssig + Lüfter) | Hersteller-Schallbericht anfordern | SAJ: 1.035–1.365 kg per **2-t-Stapler**; SolaX: 2.810 kg | SAJ Korrosionsklasse nicht angegeben |
 
-![Schrankgewichte und TA-Lärm-Schutzabstände im Vergleich](https://de-linker.com/wp-content/uploads/2026/12/outdoor-bess-cabinet-weight-ta-laerm-noise-setback.webp)
+![Schrankgewichte und TA-Lärm-Schutzabstände im Vergleich](assets/outdoor-bess-cabinet-weight-ta-laerm-noise-setback.webp)
 *Abbildung 3: Gewichtsklassen für die Baustellenlogistik im Verhältnis zu den TA-Lärm-Nachtabständen.*
 
 *Praxishinweis:* Flüssiggekühlte Systeme mit 50 % Ethylenglykol verlangen Kühlmittel-, Ventil- und Filterprüfungen im 6- bis 12-Monats-Takt (Pylontech schreibt zusätzlich halbjährliche Relais- und Aerosolprüfungen vor). Klimatisierte HVAC-Schränke (SAJ CHS2, GoodWe BAT-AC, SolarEdge CSS-OD) sparen den Glykolkreis, erfordern jedoch quartalsweise Sichtprüfungen und halbjährliche Filterreinigung.
@@ -250,7 +250,7 @@ Die Linker Technology GmbH unterstützt europäische Fachbetriebe, EPCs und gewe
 
 - **Vollständiger 8-Marken-Vergleich (DE):** [de-linker.com/de/gewerbespeicher-100-bis-261-kwh-vergleich/](https://de-linker.com/de/gewerbespeicher-100-bis-261-kwh-vergleich/)
 - **Gewerbespeicher-Lösungen (DE):** [de-linker.com/de/loesung/gewerbespeicher/](https://de-linker.com/de/loesung/gewerbespeicher/)
-- **Schriftliches Projektangebot anfordern:** [de-linker.com/de/kontakt/?intent=offer](https://de-linker.com/de/kontakt/?intent=offer)
+- **Schriftliches Projektangebot anfordern:** [de-linker.com/de/kontakt/?intent=offer](https://de-linker.com/de/kontakt/)
 - **Direkter Engineering-Kontakt:** [chester@de-linker.com](mailto:chester@de-linker.com) ([Chester John](https://de-linker.com/de/ueber-uns/chester-john/))
 - **WhatsApp Business:** [+86 133 1289 2178](https://wa.me/8613312892178)
 

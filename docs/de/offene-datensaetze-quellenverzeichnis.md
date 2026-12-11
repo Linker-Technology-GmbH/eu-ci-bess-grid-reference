@@ -1,5 +1,7 @@
 # Offene Datensätze, DOI-Register & externes Quellenverzeichnis (2026)
 
+Im [Quellenverzeichnis mit 235 Einträgen](../european-b2b-registries-directory.md) finden Sie die vier Quellengruppen. <a href="https://de-linker.com/de/seitenverzeichnis/">Deutsches Seitenverzeichnis</a> · <a href="https://de-linker.com/sitemap/">Englisches Seitenverzeichnis</a>
+
 [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/) · [Englisches Seitenverzeichnis](https://de-linker.com/sitemap/)
 
 **Version:** `v2026.12` | **Prüfstand:** `09.12.2026` | **Lizenz:** CC-BY-4.0 | **Herausgeber:** [Linker Technology GmbH](https://de-linker.com/de/ueber-uns/) | **English version:** [Open Datasets & Citation Directory](../open-datasets-citation-directory.md)
@@ -29,7 +31,7 @@ Jeder externe Eintrag verweist auf genau eine Referenzseite. Datensätze zeigen 
 
 | Eintragstyp | Zitieren Sie | Begründung |
 | :--- | :--- | :--- |
-| Datensatz mit registrierter DOI | Die versionsgenaue DOI (z. B. `10.6084/m9.figshare.35233933.v2`) | Eine versionierte DOI verweist auch nach Erscheinen einer neuen Version auf dieselben Dateien. |
+| Datensatz mit registrierter DOI | Die versionsgenaue DOI (z. B. `10.6084/m9.figshare.35233933.v3`) | Eine versionierte DOI verweist auch nach Erscheinen einer neuen Version auf dieselben Dateien. |
 | Offener Datensatz-Mirror ohne DOI (Hugging Face) | Die Datensatz-URL, ergänzt um Commit-Revision und Abrufdatum | Der Zweig `main` eines Datensatz-Repositorys kann sich ändern; der Revisions-Hash fixiert die verwendeten Dateien. |
 | Unternehmens- oder Verzeichnisprofil | URL und Abrufdatum | Profile ändern sich ohne Versionsnummer. |
 | CSV-Datei im Repository (`data/`) | GitHub-URL der Datei sowie Release-Tag oder Commit | Dateien im Zweig `main` können sich zwischen Releases ändern. |
@@ -42,13 +44,13 @@ Jeder externe Eintrag verweist auf genau eine Referenzseite. Datensätze zeigen 
 
 | Eintrag | Kennung | Version | Dateien | Lizenz | Referenzseite |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Figshare-Datensatz](https://figshare.com/articles/dataset/European_C_I_BESS_Grid_Compliance_Customs_Classification_OEM_Compatibility_Open_Reference_Dataset_2026_/35233933) | DOI [`10.6084/m9.figshare.35233933.v2`](https://doi.org/10.6084/m9.figshare.35233933.v2) | 2 | 16 (8 CSV, 8 PDF) | CC BY 4.0 | [EU-Netzkonformität](https://de-linker.com/de/eu-netzkonformitaet/) |
+| [Figshare-Datensatz](https://figshare.com/articles/dataset/European_C_I_BESS_Grid_Compliance_Customs_Classification_OEM_Compatibility_Open_Reference_Dataset_2026_/35233933) | DOI [`10.6084/m9.figshare.35233933.v3`](https://doi.org/10.6084/m9.figshare.35233933.v3) | 3 | 19 | CC BY 4.0 | [EU-Netzkonformität](https://de-linker.com/de/eu-netzkonformitaet/) |
 | [Mendeley-Data-Datensatz](https://data.mendeley.com/datasets/hr3xxt24r8/1) | DOI [`10.17632/hr3xxt24r8.1`](https://doi.org/10.17632/hr3xxt24r8.1) | 1 | 7 (3 CSV, 2 Markdown, README, CITATION) | CC BY 4.0 | [Wechselrichter-Speicher-Kompatibilität](https://de-linker.com/de/wechselrichter-speicher-kompatibilitaet/) |
 | [Hugging-Face-Datensatz `eu-ci-bess-grid-reference`](https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference) | Datensatz-Repository `Linker-Technology-GmbH/eu-ci-bess-grid-reference` (ohne DOI) | `main`, Revision `4043362` | 6 (3 CSV, README, CITATION.cff, LICENSE) | CC BY 4.0 | [DE / AT / CH / DK Abgrenzung](https://de-linker.com/de/eu-netzkonformitaet/de-at-ch-dk-abgrenzung/) |
 
 Titel der Einträge (Stand `09.12.2026`; DataCite für beide DOIs, Datensatzkarte für Hugging Face):
 
-- Figshare v2: *European C&I BESS Grid Compliance, 100-261 kWh Cabinets, ZEREZ-ID, EnWG § 14a & OEM Compatibility Open Reference Dataset (2026, v2)*
+- Figshare v3: *European C&I BESS Grid Compliance, 100-261 kWh Cabinets, ZEREZ-ID, EnWG § 14a & OEM Compatibility Open Reference Dataset (2026, v2)*
 - Mendeley Data v1: *European Commercial Battery Energy Storage (C&I BESS) Grid Compliance Thresholds, DACH/DK Boundaries, and EU CN 2026 / ADR Classification Reference Tables*
 - Hugging Face Datasets: *European C&I BESS Grid Compliance & EU CN 2026 / ADR Reference*. Die drei CSV-Dateien (`vde-4105-vs-4110-thresholds.csv`, `de-at-ch-dk-grid-rules.csv`, `eu-cn2026-adr-bess-classification.csv`) waren am Prüfstichtag bytegleich mit den Dateien in `data/`. Zitieren Sie die Datensatz-URL mit Revisions-Hash.
 
@@ -75,9 +77,9 @@ Alle sechs Dateien sind UTF-8-kodiert, kommagetrennt und verwenden `snake_case`-
                EnWG § 14a \& OEM Compatibility Open Reference Dataset (2026, v2)},
   publisher = {figshare},
   year      = {2026},
-  version   = {2},
-  doi       = {10.6084/m9.figshare.35233933.v2},
-  url       = {https://doi.org/10.6084/m9.figshare.35233933.v2},
+  version   = {3},
+  doi       = {10.6084/m9.figshare.35233933.v3},
+  url       = {https://doi.org/10.6084/m9.figshare.35233933.v3},
   note      = {CC BY 4.0}
 }
 
@@ -107,7 +109,7 @@ Alle sechs Dateien sind UTF-8-kodiert, kommagetrennt und verwenden `snake_case`-
 
 ### 2.4 `CITATION.cff` (vorgeschlagene Aktualisierung für `v2026.12`)
 
-Den vollständigen Block finden Sie in der [englischen Fassung, Abschnitt 2.4](../open-datasets-citation-directory.md). Er ergänzt die bestehende Datei um die Anschrift Steinfeldstraße 3, 39179 Barleben sowie um die Kennungen `10.6084/m9.figshare.35233933.v2`, `10.17632/hr3xxt24r8.1` und die URL des Hugging-Face-Datensatzes. Version (`2026.12`), Veröffentlichungsdatum (`2026-12-02`) und Lizenz (`CC-BY-4.0`) bleiben unverändert.
+Den vollständigen Block finden Sie in der [englischen Fassung, Abschnitt 2.4](../open-datasets-citation-directory.md). Er ergänzt die bestehende Datei um die Anschrift Steinfeldstraße 3, 39179 Barleben sowie um die Kennungen `10.6084/m9.figshare.35233933.v3`, `10.17632/hr3xxt24r8.1` und die URL des Hugging-Face-Datensatzes. Version (`2026.12`), Veröffentlichungsdatum (`2026-12-02`) und Lizenz (`CC-BY-4.0`) bleiben unverändert.
 
 ---
 

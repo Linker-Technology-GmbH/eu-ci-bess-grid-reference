@@ -10,7 +10,7 @@ Below 1 MWh, pre-wired 100–261 kWh outdoor cabinets replace 20-foot container 
 
 Every cabinet enters a commercial electrical distribution board through one of three electrical topologies: pure 400 V AC coupling for retrofit sites with existing PV strings, an all-in-one DC hybrid cabinet for new 30–100 kWp roofs, or a split outdoor DC hybrid architecture for 75–125 kW projects requiring wall-mounted UPS-grade transfer. All parameters below match published European datasheets and warranty schedules; undisclosed figures are marked **Not stated**.
 
-![AC-coupled vs all-in-one DC hybrid vs split outdoor DC hybrid C&I battery cabinet topology](https://de-linker.com/wp-content/uploads/2026/12/ac-vs-dc-hybrid-split-ci-battery-cabinet-topology.webp)
+![AC-coupled vs all-in-one DC hybrid vs split outdoor DC hybrid C&I battery cabinet topology](assets/ac-vs-dc-hybrid-split-ci-battery-cabinet-topology.webp)
 *Figure 1: Three electrical coupling paths for European 100–261 kWh commercial outdoor storage systems. Source: [de-linker.com](https://de-linker.com/solution/commercial-storage/).*
 
 ---
@@ -43,7 +43,7 @@ Nameplate kWh figures do not equal delivered AC meter energy. The table below mo
 | **SAJ 50K + 1× CB2** | 90.20 kWh | 72.8 kWh | 1.46 h / 1.38 h | Up to +3 CB2 racks per unit; 2–10 CHS2 via eManager-C1 Pro |
 | **SAJ 50K + 2× CB2** | 180.40 kWh | 145.7 kWh | 2.91 h / 2.76 h | Reaches 270.6 kWh usable (4.37 h gross) with 3× CB2 |
 
-![50 kW 4-hour evening runtime comparison for European commercial battery cabinets](https://de-linker.com/wp-content/uploads/2026/12/commercial-battery-cabinet-50kw-4hour-runtime-comparison.webp)
+![50 kW 4-hour evening runtime comparison for European commercial battery cabinets](assets/commercial-battery-cabinet-50kw-4hour-runtime-comparison.webp)
 *Figure 2: Modeled AC runtime under a 50 kW continuous shift with 2.7 kW auxiliary load. Source: [de-linker.com](https://de-linker.com/commercial-battery-storage-cabinet-100-261-kwh-europe/).*
 
 *Field pitfall:* On-grid parallel limits frequently shrink in off-grid backup mode (GoodWe ESA drops from 20 on-grid to 2 or 4 off-grid; SolaX TRENE drops from 16 to 6). Verify off-grid parallel caps separately from grid-tied scaling.
@@ -61,7 +61,7 @@ Every +10 dB increase in sound pressure level roughly triples the free-field dis
 | **75 dB** | Pylontech OPTIM US L260-OMNI (EU Manual V1.0) | 18 m / **32 m** / 56 m | 2,900 kg on narrowest 1.24 m² pad (950 × 1,300 mm); plinth ≥300 mm | Coastal C5 class Not stated in hosted datasheet |
 | **dB Not stated** | SAJ CHS2 + CB2 (HVAC, 0 glycol), SolaX TRENE (liquid + fan) | Verify OEM acoustic report | SAJ: 1,035–1,365 kg on **2-ton forklift**; SolaX: 2,810 kg | SAJ corrosion class Not stated |
 
-![Outdoor BESS cabinet weight and TA Lärm nighttime noise setback distances](https://de-linker.com/wp-content/uploads/2026/12/outdoor-bess-cabinet-weight-ta-laerm-noise-setback.webp)
+![Outdoor BESS cabinet weight and TA Lärm nighttime noise setback distances](assets/outdoor-bess-cabinet-weight-ta-laerm-noise-setback.webp)
 *Figure 3: Rigging weight classes paired against German TA Lärm nighttime setback distances.*
 
 *Field pitfall:* Liquid-cooled cabinets using 50% ethylene glycol require 6–12 month coolant, valve, and filter inspections (Pylontech also mandates 6-month relay and aerosol checks), whereas HVAC cabinets (SAJ CHS2, GoodWe BAT-AC, SolarEdge CSS-OD) eliminate glycol loops but require quarterly checks and 6-month filter cleaning.
@@ -250,7 +250,7 @@ Linker Technology GmbH supports European solar installers, EPC contractors, and 
 
 - **Full 8-Brand Benchmark Article:** [de-linker.com/commercial-battery-storage-cabinet-100-261-kwh-europe/](https://de-linker.com/commercial-battery-storage-cabinet-100-261-kwh-europe/)
 - **Commercial Storage Integration Hub:** [de-linker.com/solution/commercial-storage/](https://de-linker.com/solution/commercial-storage/)
-- **Written Project Quotation Form:** [de-linker.com/contact/?intent=offer](https://de-linker.com/contact/?intent=offer)
+- **Written Project Quotation Form:** [de-linker.com/contact/?intent=offer](https://de-linker.com/contact/)
 - **Direct Engineering Email:** [chester@de-linker.com](mailto:chester@de-linker.com) ([Chester John](https://de-linker.com/about/chester-john/))
 - **WhatsApp Business:** [+86 133 1289 2178](https://wa.me/8613312892178)
 
