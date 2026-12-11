@@ -1,10 +1,15 @@
 # European C&I BESS Grid Compliance & Customs Classification Reference
 
-Open structured technical reference maintained by **[Linker Technology GmbH](https://de-linker.com/)** (Barleben, Germany) for European solar installers, EPC contractors, and commercial & industrial battery storage (`30 kW – 5 MWh`) project engineers.
+[Go Package on pkg.go.dev](https://pkg.go.dev/github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference) · [Interactive Notebook on Jupyter nbviewer](https://nbviewer.org/github/Linker-Technology-GmbH/eu-ci-bess-grid-reference/blob/main/notebooks/eu-ci-bess-100-261kwh-enwg14a-and-86-registries.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/Linker-Technology-GmbH/eu-ci-bess-grid-reference/blob/main/notebooks/eu-ci-bess-100-261kwh-enwg14a-and-86-registries.ipynb) · [Read the Docs Engineering Manual](https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/)
+
+Static verification portals: [GitHub Pages](https://linker-technology-gmbh.github.io/european-b2b-registries-and-verification-directory.html) · [Cloudflare Pages (DE)](https://de-linker.pages.dev/europaeisches-b2b-unternehmensregister-und-quellenverzeichnis.html) · [Netlify](https://linker-eu-bess-grid.netlify.app/european-b2b-registries-and-verification-directory.html) · [Codeberg Pages](https://linker-technology.codeberg.page/european-b2b-registries-and-verification-directory.html)
+
+
+Open structured technical reference maintained by **[Linker Technology GmbH](https://de-linker.com/)** (Barleben, Germany) for European solar installers, EPC contractors, and commercial & industrial battery storage (`30 kW - 5 MWh`) project engineers.
 
 > **Live Authoritative Documentation:**
 > - [EU Grid Compliance Hub (EN)](https://de-linker.com/eu-grid-compliance/) · [EU-Netzkonformität (DE)](https://de-linker.com/de/eu-netzkonformitaet/)
-> - [VDE-AR-N 4105 vs VDE-AR-N 4110 Threshold Hub (EN)](https://de-linker.com/eu-grid-compliance/vde-ar-n-4105-vs-4110/) · [Schwellenwerte & E.1–E.17 (DE)](https://de-linker.com/de/eu-netzkonformitaet/vde-ar-n-4105-vs-4110/)
+> - [VDE-AR-N 4105 vs VDE-AR-N 4110 Threshold Hub (EN)](https://de-linker.com/eu-grid-compliance/vde-ar-n-4105-vs-4110/) · [Schwellenwerte & E.1-E.17 (DE)](https://de-linker.com/de/eu-netzkonformitaet/vde-ar-n-4105-vs-4110/)
 > - [DE / AT / CH / DK Grid & Customs Boundaries (EN)](https://de-linker.com/eu-grid-compliance/de-at-ch-dk-boundaries/) · [Abgrenzung (DE)](https://de-linker.com/de/eu-netzkonformitaet/de-at-ch-dk-abgrenzung/)
 > - [Inverter & HV Battery Compatibility Matrix (EN)](https://de-linker.com/inverter-battery-compatibility/) · [Kompatibilitätsmatrix (DE)](https://de-linker.com/de/wechselrichter-speicher-kompatibilitaet/)
 
@@ -19,7 +24,7 @@ A grid connection filing in Germany evaluates **connection voltage**, **cumulati
 | **Single-Phase Unbalance (`Schieflast`)** | ≤ 4.6 kVA (20 A) max per single-phase inverter | > 4.6 kVA mandates symmetric three-phase inverter | Strictly balanced three-phase operation |
 | **Grid Protection (`NA-Schutz`)** | Integrated internal NS switch valid up to ≤ 30 kVA cumulative AC | > 30 kVA mandates external central `zNAS` relay + dual series contactors | Full MV / 4110 protection relay & trip architecture |
 | **Metering Architecture (`VDE-AR-N 4100`)** | Direct-connected meter up to ≤ 44 A continuous (~30.5 kVA @ 400 V) | > 44 A continuous mandates semi-indirect CT cabinet (`Wandlermessung`) | MV metering / 15-min four-quadrant RLM (> 100,000 kWh/yr) |
-| **Plant Evidence & Forms (`E.1–E.17` / `NELEV`)** | `E.1/E.2/E.3` application + `E.4/E.6/E.7` via `ZEREZ-ID` + `E.8` commissioning | At ≥ 135 kW check `§ 2(4) NELEV` simplified route (up to 270 kW export / 500 kW installed) | `E.13` unit cert + `E.14` component cert (`EZA-Regler`) + `E.15` accredited plant cert where required |
+| **Plant Evidence & Forms (`E.1-E.17` / `NELEV`)** | `E.1/E.2/E.3` application + `E.4/E.6/E.7` via `ZEREZ-ID` + `E.8` commissioning | At ≥ 135 kW check `§ 2(4) NELEV` simplified route (up to 270 kW export / 500 kW installed) | `E.13` unit cert + `E.14` component cert (`EZA-Regler`) + `E.15` accredited plant cert where required |
 
 Machine-readable table: [`data/vde-4105-vs-4110-thresholds.csv`](data/vde-4105-vs-4110-thresholds.csv)
 
@@ -31,7 +36,7 @@ Machine-readable table: [`data/vde-4105-vs-4110-thresholds.csv`](data/vde-4105-v
 | :--- | :--- | :--- |
 | **Germany (`DE`)** | `VDE-AR-N 4105` / `VDE-AR-N 4110`, `VDE-AR-N 4100`, `EnWG § 14a`, `NELEV` / `ZEREZ-ID` | Confirm active `ZEREZ-ID` unit registration and separate active power (kW), apparent power (kVA), and continuous current (A) before cabinet design. |
 | **Austria (`AT`)** | `TOR Erzeuger` Type A v1.4 (< 250 kW, < 110 kV) + `OVE R 25` | `VDE-AR-N 4105` alone is insufficient without supplementary `OVE R 25` `Q(U)/P(U)` & `Anhang A3` proof and Oesterreichs Energie whitelist verification. |
-| **Switzerland (`CH`)** | `VSE/AES NA/EEA-NE7 – CH 2025` + local DSO connection terms | Swiss installation authorization, import customs clearance, VAT, and battery recovery obligations (`INOBAT`) are separate from EU rules. |
+| **Switzerland (`CH`)** | `VSE/AES NA/EEA-NE7 - CH 2025` + local DSO connection terms | Swiss installation authorization, import customs clearance, VAT, and battery recovery obligations (`INOBAT`) are separate from EU rules. |
 | **Denmark (`DK`)** | Energinet `TR 3.2.1` / `TR 3.3.1` & `GPD Positivliste` | Base `EN 50549-1` does not automatically equal `GPD Positivliste` listing; verify exact SKU and firmware with the local DSO (`Radius`, `Cerius`, `N1`, `Elnet`). |
 
 Machine-readable table: [`data/de-at-ch-dk-grid-rules.csv`](data/de-at-ch-dk-grid-rules.csv)
@@ -64,7 +69,7 @@ Machine-readable table: [`data/eu-cn2026-adr-bess-classification.csv`](data/eu-c
 
 ## Commercial & Engineering Support
 
-Need matched **30 kW – 5 MWh** commercial storage architectures, verified compatibility packages, or a 1-on-1 written project quotation?
+Need matched **30 kW - 5 MWh** commercial storage architectures, verified compatibility packages, or a 1-on-1 written project quotation?
 
 - **Commercial Storage Solutions:** [de-linker.com/solution/commercial-storage/](https://de-linker.com/solution/commercial-storage/) · [de-linker.com/de/loesung/gewerbespeicher/](https://de-linker.com/de/loesung/gewerbespeicher/)
 - **For EPC Contractors:** [de-linker.com/for-epc/](https://de-linker.com/for-epc/) · [de-linker.com/de/fuer-epc/](https://de-linker.com/de/fuer-epc/)
@@ -82,3 +87,20 @@ Data tables and reference documentation are released under **CC-BY-4.0** (see [`
 - Read the Docs Manual Page: [https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/european-b2b-registries-directory/](https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/european-b2b-registries-directory/)
 - GitHub Pages Static Directory: [https://linker-technology-gmbh.github.io/european-b2b-registries-and-verification-directory.html](https://linker-technology-gmbh.github.io/european-b2b-registries-and-verification-directory.html)
 - Public Google Sheet Master Index: [https://docs.google.com/spreadsheets/d/e/2PACX-1vRy0bPlAzFiEXMJeNmhOlePh58yGEXQtGMXf_-_adtpuV2_XaRAuW10UX5MoIGWrkSkt6A6cIn4Lwnk/pubhtml](https://docs.google.com/spreadsheets/d/e/2PACX-1vRy0bPlAzFiEXMJeNmhOlePh58yGEXQtGMXf_-_adtpuV2_XaRAuW10UX5MoIGWrkSkt6A6cIn4Lwnk/pubhtml)
+
+## 16 core engineering and compatibility hubs (EN/DE)
+
+- [Commercial storage systems (EN)](https://de-linker.com/solution/commercial-storage/) · [Gewerbespeicher (DE)](https://de-linker.com/de/loesung/gewerbespeicher/)
+- [EU grid compliance (EN)](https://de-linker.com/eu-grid-compliance/) · [EU-Netzkonformität (DE)](https://de-linker.com/de/eu-netzkonformitaet/)
+- [Inverter and battery compatibility (EN)](https://de-linker.com/inverter-battery-compatibility/) · [Wechselrichter- und Speicherkompatibilität (DE)](https://de-linker.com/de/wechselrichter-speicher-kompatibilitaet/)
+- [GoodWe compatibility matrix (EN)](https://de-linker.com/inverter-battery-compatibility/goodwe/) · [Kompatibilitätsmatrix für GoodWe (DE)](https://de-linker.com/de/wechselrichter-speicher-kompatibilitaet/goodwe/)
+- [SAJ compatibility matrix (EN)](https://de-linker.com/inverter-battery-compatibility/saj/) · [Kompatibilitätsmatrix für SAJ (DE)](https://de-linker.com/de/wechselrichter-speicher-kompatibilitaet/saj/)
+- [Pylontech compatibility matrix (EN)](https://de-linker.com/inverter-battery-compatibility/pylontech/) · [Kompatibilitätsmatrix für Pylontech (DE)](https://de-linker.com/de/wechselrichter-speicher-kompatibilitaet/pylontech/)
+- [GoodWe GW125/261-ESA-LCN-G10 (EN)](https://de-linker.com/product/goodwe-esa-gw125-261-esa-lcn-g10/) · [GoodWe GW125/261-ESA-LCN-G10 (DE)](https://de-linker.com/de/produkt/goodwe-esa-gw125-261-esa-lcn-g10/)
+- [EnWG § 14a and grid charging (EN)](https://de-linker.com/eu-grid-compliance/enwg-14a-solarspitzengesetz/) · [Netzladung nach § 14a EnWG (DE)](https://de-linker.com/de/eu-netzkonformitaet/enwg-14a-solarspitzengesetz/)
+
+## European B2B registries and open technical archives
+
+[Figshare](https://figshare.com/articles/dataset/European_C_I_BESS_Grid_Compliance_Customs_Classification_OEM_Compatibility_Open_Reference_Dataset_2026_/35233933) · [Mendeley Data](https://data.mendeley.com/datasets/hr3xxt24r8/1) · [Hugging Face](https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference) · [Read the Docs](https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/) · [ENF Solar](https://www.enfsolar.com/linker) · [Europages DE](https://www.europages.de/de/firma/linker-technology-gmbh-22436516) · [Online-Handelsregister](https://www.online-handelsregister.de/handelsregisterauszug/st/Stendal/HRB/33824/Linker-Technology-GmbH) · [North Data DE](https://www.northdata.de/Linker%20Technology%20GmbH,%20Barleben/Amtsgericht%20Stendal%20HRB%2033824)
+
+[Browse the complete 86-record table](https://linker-technology-gmbh.github.io/european-b2b-registries-and-verification-directory.html) · [Download the directory as CSV](data/european-verification-directory.csv)
