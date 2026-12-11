@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="description" content="Open CC-BY-4.0 engineering reference for European commercial & industrial battery energy storage systems (30 kW - 5 MWh): VDE-AR-N 4105 vs 4110, DE/AT/CH/DK boundaries, EU CN 2026 & ADR transport, OEM compatibility, and 100-261 kWh outdoor cabinet benchmarks (EN/DE)." /><link rel="canonical" href="https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>EU C&I BESS Grid Compliance & Compatibility Reference</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="stylesheets/extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Overview";
+        var mkdocs_page_input_path = "index.md";
+        var mkdocs_page_url = "/eu-ci-bess-grid-reference/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="." class="icon icon-home"> EU C&I BESS Grid Compliance & Compatibility Reference
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Overview</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#reference-manuals-in-this-documentation-set">Reference Manuals in This Documentation Set</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#open-engineering-verification-mirrors">Open Engineering &amp; Verification Mirrors</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#commercial-engineering-1-on-1-b2b-project-quotations">Commercial Engineering &amp; 1-on-1 B2B Project Quotations</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="eu-grid-standards/">EU Grid Standards (DE/AT/CH/DK)</a>
+    <ul>
+    <li class="toctree-l2"><a class="reference internal" href="eu-grid-standards/#1-germany-vde-ar-n-4105-low-voltage-vs-vde-ar-n-4110-medium-voltage-135-kw">1. Germany: VDE-AR-N 4105 (Low Voltage) vs VDE-AR-N 4110 (Medium Voltage / &gt;= 135 kW)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="eu-grid-standards/#key-german-statutory-notes-zerez-id-24-nelev-14a-enwg">Key German Statutory Notes (ZEREZ-ID, § 2(4) NELEV, § 14a EnWG)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="eu-grid-standards/#2-cross-border-boundaries-germany-de-austria-at-switzerland-ch-denmark-dk">2. Cross-Border Boundaries: Germany (DE), Austria (AT), Switzerland (CH), Denmark (DK)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="eu-grid-standards/#3-pre-engineering-verification-checklist">3. Pre-Engineering Verification Checklist</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="cn2026-adr-customs/">EU CN 2026 Customs & ADR Transport</a>
+    <ul>
+    <li class="toctree-l2"><a class="reference internal" href="cn2026-adr-customs/#1-eu-cn-2026-hs-codes-adr-road-transport-matrix">1. EU CN 2026 HS Codes &amp; ADR Road Transport Matrix</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="cn2026-adr-customs/#2-practical-logistics-customs-separation-rules">2. Practical Logistics &amp; Customs Separation Rules</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="cn2026-adr-customs/#3-compliance-notice-engineering-contact">3. Compliance Notice &amp; Engineering Contact</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="inverter-battery-compatibility/">C&I Inverter-Battery Compatibility</a>
+    <ul>
+    <li class="toctree-l2"><a class="reference internal" href="inverter-battery-compatibility/#1-released-goodwe-ci-inverter-hv-battery-pairings">1. Released GoodWe C&amp;I Inverter &amp; HV Battery Pairings</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="inverter-battery-compatibility/#2-all-in-one-commercial-bess-systems-30-kw-5-mwh-integration">2. All-in-One Commercial BESS Systems (30 kW – 5 MWh Integration)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="inverter-battery-compatibility/#3-mandatory-smart-meters-cts-parallel-controllers-sec3000c-and-backup-transfer-sts">3. Mandatory Smart Meters, CTs, Parallel Controllers (SEC3000C), and Backup Transfer (STS)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="inverter-battery-compatibility/#4-machine-readable-verification-b2b-support">4. Machine-Readable Verification &amp; B2B Support</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/">100-261 kWh Outdoor Cabinets (EN)</a>
+    <ul>
+    <li class="toctree-l2"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#1-topology-site-wiring-split">1. Topology &amp; Site Wiring Split</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#2-50-kw-evening-shift-4-hour-runtime-parallel-limits">2. 50 kW Evening Shift (4-Hour Runtime) &amp; Parallel Limits</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#3-thermal-cooling-ta-larm-night-setbacks-coastal-limits">3. Thermal Cooling, TA Lärm Night Setbacks &amp; Coastal Limits</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#4-round-trip-efficiency-cycle-life-boundaries">4. Round-Trip Efficiency &amp; Cycle Life Boundaries</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#5-warranty-splits-cloud-locks-german-grid-thresholds">5. Warranty Splits, Cloud Locks &amp; German Grid Thresholds</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#german-grid-connection-thresholds-quick-check">German Grid Connection Thresholds Quick Check</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#6-2026-european-price-bands-site-decision-matrix">6. 2026 European Price Bands &amp; Site Decision Matrix</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#seven-constraint-site-selector">Seven-Constraint Site Selector</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#7-brand-by-brand-field-profiles-direct-toc-jump">7. Brand-by-Brand Field Profiles (Direct TOC Jump)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#goodwe-esa-261-gw125261-esa-lcn-g10">GoodWe ESA 261 (GW125/261-ESA-LCN-G10)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#goodwe-et-etr-80125-kw-bat-c">GoodWe ET / ETR 80–125 kW + BAT-C</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#pylontech-optim-us-l260-omni">Pylontech OPTIM US L260-OMNI</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#saj-chs2-299k50k-cb2">SAJ CHS2 (29.9K–50K) + CB2</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#sungrow-powerstack-st255cs-2h">Sungrow PowerStack ST255CS-2H</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#huawei-luna2000-215-2s10">Huawei LUNA2000-215-2S10</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#solax-trene-p125b261l-e-peer-benchmark">SolaX TRENE P125B261L-E (Peer Benchmark)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#fox-ess-g-max-gm215kwh-100kw-2hf-peer-benchmark">Fox ESS G-MAX GM215kWh-100kW-2hF (Peer Benchmark)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#solaredge-css-od-197-kwh-peer-benchmark">SolarEdge CSS-OD 197 kWh (Peer Benchmark)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#8-pre-quote-engineering-checklist-1-on-1-b2b-contact">8. Pre-Quote Engineering Checklist &amp; 1-on-1 B2B Contact</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#request-a-1-on-1-b2b-engineering-quotation-30-kw-5-mwh">Request a 1-on-1 B2B Engineering Quotation (30 kW – 5 MWh)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="ci-battery-cabinets-100-261-kwh-en/#9-primary-reference-basis">9. Primary Reference Basis</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/">Gewerbespeicher 100-261 kWh (DE)</a>
+    <ul>
+    <li class="toctree-l2"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#1-topologie-und-einbindung-in-ihre-bestandsanlage">1. Topologie und Einbindung in Ihre Bestandsanlage</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#2-50-kw-abendschicht-4-stunden-laufzeit-und-parallelbetrieb">2. 50-kW-Abendschicht (4-Stunden-Laufzeit) und Parallelbetrieb</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#3-kuhlung-ta-larm-nachtabstande-und-kustenklassen">3. Kühlung, TA-Lärm-Nachtabstände und Küstenklassen</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#4-rundlauf-wirkungsgrad-und-zyklen-messbedingungen">4. Rundlauf-Wirkungsgrad und Zyklen-Messbedingungen</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#5-garantieaufschlusselung-cloud-bindung-und-deutsche-netzschwellen">5. Garantieaufschlüsselung, Cloud-Bindung und deutsche Netzschwellen</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#kurzcheck-deutscher-netzanschlussschwellen">Kurzcheck deutscher Netzanschlussschwellen</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#6-europaische-preisbander-2026-und-entscheidungsmatrix">6. Europäische Preisbänder 2026 und Entscheidungsmatrix</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#standort-entscheidungsmatrix-7-hauptengpasse">Standort-Entscheidungsmatrix (7 Hauptengpässe)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#7-markenprofile-fur-den-direktabsprung-im-inhaltsverzeichnis">7. Markenprofile für den Direktabsprung im Inhaltsverzeichnis</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#goodwe-esa-261-gw125261-esa-lcn-g10">GoodWe ESA 261 (GW125/261-ESA-LCN-G10)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#goodwe-et-etr-80125-kw-bat-c">GoodWe ET / ETR 80–125 kW + BAT-C</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#pylontech-optim-us-l260-omni">Pylontech OPTIM US L260-OMNI</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#saj-chs2-299k50k-cb2">SAJ CHS2 (29.9K–50K) + CB2</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#sungrow-powerstack-st255cs-2h">Sungrow PowerStack ST255CS-2H</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#huawei-luna2000-215-2s10">Huawei LUNA2000-215-2S10</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#solax-trene-p125b261l-e-vergleichsreferenz">SolaX TRENE P125B261L-E (Vergleichsreferenz)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#fox-ess-g-max-gm215kwh-100kw-2hf-vergleichsreferenz">Fox ESS G-MAX GM215kWh-100kW-2hF (Vergleichsreferenz)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#solaredge-css-od-197-kwh-vergleichsreferenz">SolarEdge CSS-OD 197 kWh (Vergleichsreferenz)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#8-sechs-pflichtangaben-vor-ihrer-angebotsanfrage-b2b-kontakt">8. Sechs Pflichtangaben vor Ihrer Angebotsanfrage &amp; B2B-Kontakt</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#1-zu-1-b2b-projektangebot-anfordern-30-kw-5-mwh">1-zu-1 B2B-Projektangebot anfordern (30 kW – 5 MWh)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="gewerbespeicher-100-261-kwh-de/#9-primarquellen">9. Primärquellen</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="zerez-id-nelev-compliance-en/">ZEREZ-ID & NELEV Sec 4 Guide (EN)</a>
+    <ul>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-compliance-en/#1-dual-track-zerez-verification-workflow">1. Dual-Track ZEREZ Verification Workflow</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-compliance-en/#2-zerez-id-format-pre-check-status-enumeration">2. ZEREZ-ID Format Pre-Check &amp; Status Enumeration</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-compliance-en/#connection-evidence-status-tiers">Connection Evidence Status Tiers</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-compliance-en/#3-four-step-pre-nab-checklist-pure-dc-battery-rule">3. Four-Step Pre-NAB Checklist &amp; Pure DC Battery Rule</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-compliance-en/#pre-commissioning-verification-checklist">Pre-Commissioning Verification Checklist</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-compliance-en/#4-12-series-50-sku-german-zerez-id-vde-certificate-matrix">4. 12-Series / 50-SKU German ZEREZ-ID &amp; VDE Certificate Matrix</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-compliance-en/#5-transitional-confirmations-certificate-revision-notices">5. Transitional Confirmations &amp; Certificate Revision Notices</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-compliance-en/#6-statutory-form-mapping-vde-ar-n-4105-4110-annex-e-24-nelev-thresholds">6. Statutory Form Mapping (VDE-AR-N 4105 / 4110 Annex E) &amp; § 2(4) NELEV Thresholds</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-compliance-en/#statutory-role-boundaries-an-ae-vnb-zs-equipment-supplier">Statutory Role Boundaries (AN / AE / VNB / ZS / Equipment Supplier)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-compliance-en/#vde-ar-n-4105-4110-annex-e-form-mapping-e1e8-e9e17-closure">VDE-AR-N 4105 / 4110 Annex E Form Mapping (E.1–E.8 &amp; E.9–E.17 Closure)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-compliance-en/#german-power-thresholds-24-nelev-simplified-route-ladder">German Power Thresholds &amp; § 2(4) NELEV Simplified Route Ladder</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-compliance-en/#7-project-questions-faq">7. Project Questions (FAQ)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-compliance-en/#1-do-installers-still-need-to-email-160-page-sgs-or-tuv-annexes-to-german-grid-operators">1. Do installers still need to email 160-page SGS or TÜV annexes to German grid operators?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-compliance-en/#2-do-standalone-high-voltage-battery-cabinets-such-as-goodwe-bat-ac-or-saj-cb2-have-a-zerez-id">2. Do standalone high-voltage battery cabinets such as GoodWe BAT-AC or SAJ CB2 have a ZEREZ-ID?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-compliance-en/#3-what-does-goodwe-etr-g10s-ptcer-status-mean-for-a-135-kw-commercial-project">3. What does GoodWe ETR-G10's PTCER status mean for a &gt;= 135 kW commercial project?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-compliance-en/#4-why-does-saj-hs3-list-different-zerez-codes-for-w-px-and-g-px-suffixes">4. Why does SAJ HS3 list different ZEREZ codes for W-PX and G-PX suffixes?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-compliance-en/#5-can-a-datasheet-certification-row-replace-a-zerez-id-for-pylontech-l260-omni-or-goodwe-eha-g20">5. Can a datasheet certification row replace a ZEREZ-ID for Pylontech L260-OMNI or GoodWe EHA-G20?</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-compliance-en/#8-authoritative-statutory-sources-1-on-1-b2b-engineering-verification">8. Authoritative Statutory Sources &amp; 1-on-1 B2B Engineering Verification</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-compliance-en/#official-german-statutory-registry-references">Official German Statutory &amp; Registry References</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-compliance-en/#linker-authoritative-hubs-1-on-1-project-quote-desk-30-kw-5-mwh">Linker Authoritative Hubs &amp; 1-on-1 Project Quote Desk (30 kW – 5 MWh)</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/">ZEREZ-ID & NELEV § 4 Leitfaden (DE)</a>
+    <ul>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#1-zweigleisiger-prufworkflow-uber-das-zerez-portal">1. Zweigleisiger Prüfworkflow über das ZEREZ-Portal</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#2-syntax-vorabprufung-der-zerez-id-statusstufen">2. Syntax-Vorabprüfung der ZEREZ-ID &amp; Statusstufen</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#statusstufen-der-anschlussnachweise">Statusstufen der Anschlussnachweise</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#3-vier-schritte-vor-dem-nab-regel-fur-reine-dc-schranke">3. Vier Schritte vor dem NAB &amp; Regel für reine DC-Schränke</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#prufliste-vor-der-inbetriebnahme">Prüfliste vor der Inbetriebnahme</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#4-12-serien-50-sku-zertifikatsmatrix-fur-deutschland">4. 12-Serien / 50-SKU-Zertifikatsmatrix für Deutschland</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#5-hinweise-zu-ubergangsbestatigungen-register-fortschreibungen">5. Hinweise zu Übergangsbestätigungen &amp; Register-Fortschreibungen</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#6-formularzuordnung-vde-ar-n-4105-4110-anhang-e-2-abs-4-nelev">6. Formularzuordnung (VDE-AR-N 4105 / 4110 Anhang E) &amp; § 2 Abs. 4 NELEV</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#gesetzliche-rollenabgrenzung-an-ae-vnb-zs-lieferant">Gesetzliche Rollenabgrenzung (AN / AE / VNB / ZS / Lieferant)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#vde-ar-n-4105-4110-anhang-e-formulare-e1e8-abschluss-e9e17">VDE-AR-N 4105 / 4110 Anhang E: Formulare E.1–E.8 &amp; Abschluss E.9–E.17</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#deutsche-leistungsschwellen-vereinfachtes-verfahren-nach-2-abs-4-nelev">Deutsche Leistungsschwellen &amp; vereinfachtes Verfahren nach § 2 Abs. 4 NELEV</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#7-fragen-aus-der-projektplanung-faq">7. Fragen aus der Projektplanung (FAQ)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#1-mussen-installateure-noch-160-seitige-sgs-oder-tuv-anhange-manuell-beim-vnb-einreichen">1. Müssen Installateure noch 160-seitige SGS- oder TÜV-Anhänge manuell beim VNB einreichen?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#2-haben-reine-batterieschranke-wie-goodwe-bat-ac-oder-saj-cb2-eine-eigene-zerez-id">2. Haben reine Batterieschränke wie GoodWe BAT-AC oder SAJ CB2 eine eigene ZEREZ-ID?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#3-was-bedeutet-der-ptcer-status-der-goodwe-etr-g10-serie-bei-projekten-ab-135-kw">3. Was bedeutet der PTCER-Status der GoodWe-ETR-G10-Serie bei Projekten ab 135 kW?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#4-warum-fuhrt-der-saj-hs3-getrennte-zerez-codes-fur-w-px-und-g-px">4. Warum führt der SAJ HS3 getrennte ZEREZ-Codes für W-PX und G-PX?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#5-genugt-eine-normenangabe-im-datenblatt-fur-pylontech-l260-omni-oder-goodwe-eha-g20">5. Genügt eine Normenangabe im Datenblatt für Pylontech L260-OMNI oder GoodWe EHA-G20?</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#8-offizielle-rechtsquellen-1-zu-1-projektprufung">8. Offizielle Rechtsquellen &amp; 1-zu-1-Projektprüfung</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#amtliche-norm-und-registerquellen-deutschland">Amtliche Norm- und Registerquellen (Deutschland)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="zerez-id-nelev-leitfaden-de/#linker-fachportale-b2b-projektprufung-30-kw-5-mwh">Linker-Fachportale &amp; B2B-Projektprüfung (30 kW – 5 MWh)</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/">EnWG § 14a & Solarspitzengesetz Guide (EN)</a>
+    <ul>
+    <li class="toctree-l2"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#1-statutory-background-14a-enwg-solarspitzengesetz-9-51-eeg">1. Statutory Background: § 14a EnWG &amp; Solarspitzengesetz (§ 9 / § 51 EEG)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#controllable-consumption-devices-14a-enwg-bk6-22-300">Controllable Consumption Devices (§ 14a EnWG / BK6-22-300)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#solarspitzengesetz-9-5151a-eeg-2025">Solarspitzengesetz (§ 9 &amp; §§ 51/51a EEG 2025)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#2-tariff-grid-fee-reduction-models-modul-13-vs-commercial-rlm">2. Tariff &amp; Grid-Fee Reduction Models (Modul 1–3 vs. Commercial RLM)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#3-two-zone-control-topology-imsys-fnn-steuerbox-local-rs485-ems">3. Two-Zone Control Topology: iMSys, FNN Steuerbox &amp; Local RS485 EMS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#external-limit-control-interface-evcc-fnn-2bit-openems-mapping">External Limit Control Interface (evcc / FNN-2bit &amp; OpenEMS Mapping)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#certified-ems-gateways-din-rail-meter-interfaces">Certified EMS Gateways &amp; DIN-Rail Meter Interfaces</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#4-active-hardware-mapping-sub-30-kva-sweet-spot-filing-checklist">4. Active Hardware Mapping, Sub-30 kVA Sweet Spot &amp; Filing Checklist</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#canonical-hardware-series-mapping-pr-1311-selftrue-verified-links">Canonical Hardware &amp; Series Mapping (PR #1311 self=True Verified Links)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#four-step-filing-pre-commissioning-checklist">Four-Step Filing &amp; Pre-Commissioning Checklist</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#5-project-questions-faq">5. Project Questions (FAQ)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#1-if-i-configure-a-hybrid-inverter-for-zero-grid-charge-in-the-app-is-it-exempt-from-enwg-14a">1. If I configure a hybrid inverter for 'Zero Grid Charge' in the app, is it exempt from EnWG § 14a?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#2-does-a-14a-dso-dimming-event-stop-a-site-from-using-its-own-rooftop-solar-or-battery-energy">2. Does a § 14a DSO dimming event stop a site from using its own rooftop solar or battery energy?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#3-does-commercial-storage-above-100-kw-receive-the-04-proportional-minimum-power-floor-under-14a">3. Does commercial storage above 100 kW receive the 0.4 proportional minimum-power floor under § 14a?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#4-how-can-pv-oversizing-change-the-use-of-midday-generation-under-the-60-rule">4. How can PV oversizing change the use of midday generation under the 60% rule?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#5-does-the-german-zero-vat-rate-apply-automatically-to-equipment-for-b2b-resale">5. Does the German zero VAT rate apply automatically to equipment for B2B resale?</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="enwg-14a-solarspitzengesetz-en/#6-authoritative-statutory-sources-1-on-1-project-quote-desk-30-kw-5-mwh">6. Authoritative Statutory Sources &amp; 1-on-1 Project Quote Desk (30 kW – 5 MWh)</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/">EnWG § 14a & Solarspitzengesetz Leitfaden (DE)</a>
+    <ul>
+    <li class="toctree-l2"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#1-rechtsrahmen-14a-enwg-solarspitzengesetz-9-51-eeg">1. Rechtsrahmen: § 14a EnWG &amp; Solarspitzengesetz (§ 9 / § 51 EEG)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#steuerbare-verbrauchseinrichtungen-14a-enwg-bk6-22-300">Steuerbare Verbrauchseinrichtungen (§ 14a EnWG / BK6-22-300)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#solarspitzengesetz-9-5151a-eeg-2025">Solarspitzengesetz (§ 9 &amp; §§ 51/51a EEG 2025)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#2-tarif-netzentgelt-modelle-module-13-gegenuber-gewerbe-rlm">2. Tarif- &amp; Netzentgelt-Modelle (Module 1–3 gegenüber Gewerbe-RLM)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#3-zweizonen-steuerungstopologie-imsys-fnn-steuerbox-lokales-rs485-ems">3. Zweizonen-Steuerungstopologie: iMSys, FNN-Steuerbox &amp; lokales RS485-EMS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#schnittstellenlogik-zur-externen-leistungsbegrenzung-evcc-fnn-2bit-openems">Schnittstellenlogik zur externen Leistungsbegrenzung (evcc / FNN-2bit &amp; OpenEMS)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#zertifizierte-ems-gateways-hutschienen-smart-meter">Zertifizierte EMS-Gateways &amp; Hutschienen-Smart-Meter</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#4-aktive-systemzuordnung-29999-kva-grenze-prufliste">4. Aktive Systemzuordnung, 29,999-kVA-Grenze &amp; Prüfliste</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#serien-zuordnung-verifizierte-produktlinks-pr-1311-selftrue">Serien-Zuordnung &amp; verifizierte Produktlinks (PR #1311 self=True)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#vier-schritte-prufliste-vor-der-inbetriebnahme">Vier Schritte &amp; Prüfliste vor der Inbetriebnahme</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#5-fragen-aus-der-projektplanung-faq">5. Fragen aus der Projektplanung (FAQ)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#1-entfallt-die-14a-pflicht-wenn-der-batteriespeicher-per-app-auf-reines-pv-laden-gestellt-wird">1. Entfällt die §-14a-Pflicht, wenn der Batteriespeicher per App auf „reines PV-Laden“ gestellt wird?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#2-unterbricht-ein-14a-dimmsignal-des-netzbetreibers-den-solaren-eigenverbrauch-im-gebaude">2. Unterbricht ein §-14a-Dimmsignal des Netzbetreibers den solaren Eigenverbrauch im Gebäude?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#3-erhalten-groe-gewerbespeicher-den-04-skalierungsfaktor-fur-die-mindestbezugsleistung">3. Erhalten große Gewerbespeicher den 0,4-Skalierungsfaktor für die Mindestbezugsleistung?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#4-wie-verandert-eine-groere-pv-auslegung-die-nutzung-der-mittagserzeugung-bei-60-deckel">4. Wie verändert eine größere PV-Auslegung die Nutzung der Mittagserzeugung bei 60-%-Deckel?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#5-gilt-der-deutsche-umsatzsteuer-nullsatz-automatisch-fur-gerate-zum-b2b-weiterverkauf">5. Gilt der deutsche Umsatzsteuer-Nullsatz automatisch für Geräte zum B2B-Weiterverkauf?</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="enwg-14a-solarspitzengesetz-de/#6-amtliche-rechtsquellen-1-zu-1-projektangebot-30-kw-5-mwh">6. Amtliche Rechtsquellen &amp; 1-zu-1-Projektangebot (30 kW – 5 MWh)</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="open-datasets-citation-directory/">Open Datasets & Citation Directory (EN)</a>
+    <ul>
+    <li class="toctree-l2"><a class="reference internal" href="open-datasets-citation-directory/#1-scope-methodology">1. Scope &amp; methodology</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="open-datasets-citation-directory/#inclusion-rules">Inclusion rules</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="open-datasets-citation-directory/#how-the-pairing-works">How the pairing works</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="open-datasets-citation-directory/#how-to-cite">How to cite</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="open-datasets-citation-directory/#2-open-datasets-doi-version-registry">2. Open datasets &amp; DOI version registry</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="open-datasets-citation-directory/#21-registered-dois-and-open-dataset-mirrors">2.1 Registered DOIs and open dataset mirrors</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="open-datasets-citation-directory/#22-repository-csv-files-data">2.2 Repository CSV files (data/)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="open-datasets-citation-directory/#23-bibtex">2.3 BibTeX</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="open-datasets-citation-directory/#24-citationcff-proposed-update-for-v202612">2.4 CITATION.cff (proposed update for v2026.12)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="open-datasets-citation-directory/#3-verified-european-industry-corporate-profiles">3. Verified European industry &amp; corporate profiles</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="open-datasets-citation-directory/#4-technical-documentation-self-published-pdf-toolkits">4. Technical documentation &amp; self-published PDF toolkits</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="open-datasets-citation-directory/#41-external-documentation-mirrors">4.1 External documentation mirrors</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="open-datasets-citation-directory/#42-engineering-toolkit-pdfs-on-de-linkercom">4.2 Engineering toolkit PDFs on de-linker.com</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="open-datasets-citation-directory/#5-cc-by-40-license-legal-imprint-maintenance-log">5. CC-BY-4.0 license, legal imprint &amp; maintenance log</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="open-datasets-citation-directory/#license">License</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="open-datasets-citation-directory/#imprint">Imprint</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="open-datasets-citation-directory/#maintenance-log">Maintenance log</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/">Offene Datensätze & Quellenverzeichnis (DE)</a>
+    <ul>
+    <li class="toctree-l2"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#1-geltungsbereich-methodik">1. Geltungsbereich &amp; Methodik</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#aufnahmekriterien">Aufnahmekriterien</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#zuordnungsregel">Zuordnungsregel</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#zitierweise">Zitierweise</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#2-offene-datensatze-doi-versionsregister">2. Offene Datensätze &amp; DOI-Versionsregister</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#21-registrierte-dois-und-offene-datensatz-mirrors">2.1 Registrierte DOIs und offene Datensatz-Mirrors</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#22-csv-dateien-im-repository-data">2.2 CSV-Dateien im Repository (data/)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#23-bibtex">2.3 BibTeX</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#24-citationcff-vorgeschlagene-aktualisierung-fur-v202612">2.4 CITATION.cff (vorgeschlagene Aktualisierung für v2026.12)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#3-geprufte-europaische-branchen-unternehmensprofile">3. Geprüfte europäische Branchen- &amp; Unternehmensprofile</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#4-technische-dokumentation-selbst-veroffentlichte-pdf-pakete">4. Technische Dokumentation &amp; selbst veröffentlichte PDF-Pakete</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#41-externe-dokumentations-mirrors">4.1 Externe Dokumentations-Mirrors</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#42-engineering-pdfs-auf-de-linkercom">4.2 Engineering-PDFs auf de-linker.com</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#5-cc-by-40-lizenz-impressum-pflegeprotokoll">5. CC-BY-4.0-Lizenz, Impressum &amp; Pflegeprotokoll</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#lizenz">Lizenz</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#impressum">Impressum</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="de/offene-datensaetze-quellenverzeichnis/#pflegeprotokoll">Pflegeprotokoll</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="european-b2b-registries-directory/">European B2B Registries & Verification Index (206)</a>
+    <ul>
+    <li class="toctree-l2"><a class="reference internal" href="european-b2b-registries-directory/#regional-verification-portals">Regional verification portals</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="european-b2b-registries-directory/#open-datasets-specifications-and-software-51">Open datasets, specifications and software (51)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="european-b2b-registries-directory/#company-registers-and-trade-directories-55">Company registers and trade directories (55)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="european-b2b-registries-directory/#engineering-notes-and-publisher-archives-85">Engineering notes and publisher archives (85)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="european-b2b-registries-directory/#sizing-tools-and-software-directories-15">Sizing tools and software directories (15)</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href=".">EU C&I BESS Grid Compliance & Compatibility Reference</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Overview</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference/edit/main/docs/index.md">Edit on Linker-Technology-GmbH/eu-ci-bess-grid-reference</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="european-ci-bess-grid-compliance-customs-compatibility-reference">European C&amp;I BESS Grid Compliance, Customs &amp; Compatibility Reference<a class="headerlink" href="#european-ci-bess-grid-compliance-customs-compatibility-reference" title="Permanent link">&para;</a></h1>
+<p><a href="https://de-linker.com/sitemap/">English site directory</a> · <a href="https://de-linker.com/de/seitenverzeichnis/">Deutsches Seitenverzeichnis</a> · <a href="european-b2b-registries-directory/">206 public records</a> · <a href="https://sites.google.com/view/linker-technology-gmbh">Google Sites (EN)</a> · <a href="https://sites.google.com/view/de-linker-gewerbespeicher">Google Sites (DE)</a></p>
+<p>Technical engineering documentation maintained by <strong><a href="https://de-linker.com/">Linker Technology GmbH</a></strong> (Barleben, Saxony-Anhalt, Germany) for European solar installers, EPC contractors, electrical planners, and commercial &amp; industrial battery energy storage (<code>30 kW - 5 MWh</code>) project developers.</p>
+<p>All data tables are released under <strong>CC-BY-4.0</strong> and grounded in published European grid codes, Commission Implementing Regulation <code>(EU) 2025/1926</code>, and hosted OEM datasheets and compatibility declarations.</p>
+<hr />
+<h2 id="reference-manuals-in-this-documentation-set">Reference Manuals in This Documentation Set<a class="headerlink" href="#reference-manuals-in-this-documentation-set" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Guide</th>
+<th style="text-align: left;">Engineering Scope</th>
+<th style="text-align: left;">Underlying Machine-Readable Source</th>
+<th style="text-align: left;">Live Authoritative Hub</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong><a href="eu-grid-standards/">EU Grid Compliance &amp; DACH/DK Thresholds</a></strong></td>
+<td style="text-align: left;">German <code>VDE-AR-N 4105</code> vs <code>4110</code> (<code>4.6 kVA</code>, <code>30 kVA zNAS</code>, <code>44 A</code> <code>VDE-AR-N 4100</code> CT metering, <code>135 kW / § 2(4) NELEV</code>, <code>ZEREZ-ID</code>, <code>§ 14a EnWG</code>) and <strong>DE / AT / CH / DK</strong> verification boundaries</td>
+<td style="text-align: left;"><code>data/vde-4105-vs-4110-thresholds.csv</code><br><code>data/de-at-ch-dk-grid-rules.csv</code></td>
+<td style="text-align: left;"><a href="https://de-linker.com/eu-grid-compliance/">de-linker.com/eu-grid-compliance/</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><a href="cn2026-adr-customs/">EU CN 2026 Customs &amp; ADR Dangerous Goods</a></strong></td>
+<td style="text-align: left;">EU Combined Nomenclature 2026 (<code>(EU) 2025/1926</code>) HS tariff codes and <strong>ADR (<code>UN 3480</code> / <code>UN 3481</code>)</strong> road-transport classifications across 6 commercial BESS hardware classes</td>
+<td style="text-align: left;"><code>data/eu-cn2026-adr-bess-classification.csv</code></td>
+<td style="text-align: left;"><a href="https://de-linker.com/eu-grid-compliance/de-at-ch-dk-boundaries/">de-linker.com/eu-grid-compliance/de-at-ch-dk-boundaries/</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><a href="inverter-battery-compatibility/">C&amp;I Inverter &amp; HV Battery Compatibility</a></strong></td>
+<td style="text-align: left;">Verified <code>30 kW - 5 MWh</code> commercial hybrid inverters, HV battery racks, all-in-one cabinets, mandatory meters/CTs/STS switchgear, firmware baselines, and PDF citations</td>
+<td style="text-align: left;">Live <code>engineering-feed</code> (<code>application = commercial</code>, 36 public models)</td>
+<td style="text-align: left;"><a href="https://de-linker.com/inverter-battery-compatibility/">de-linker.com/inverter-battery-compatibility/</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><a href="ci-battery-cabinets-100-261-kwh-en/">100-261 kWh Commercial Battery Cabinets (EN)</a></strong></td>
+<td style="text-align: left;">Datasheet-verified engineering quick reference for 8 brands / 9 outdoor C&amp;I cabinets (<code>50 kW</code> 4-hour runtime, <code>TA Lärm</code> setbacks, warranty splits, <code>VDE-AR-N 4105/4110</code>)</td>
+<td style="text-align: left;">18 OEM datasheets &amp; warranty PDFs (verified <code>2026-12-05</code>)</td>
+<td style="text-align: left;"><a href="https://de-linker.com/commercial-battery-storage-cabinet-100-261-kwh-europe/">de-linker.com/commercial-battery-storage-cabinet-100-261-kwh-europe/</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><a href="gewerbespeicher-100-261-kwh-de/">Gewerbespeicher 100-261 kWh Outdoor (DE)</a></strong></td>
+<td style="text-align: left;">Datenblattgeprüfte deutsche Kurzreferenz für 8 Marken / 9 Outdoor-Gewerbespeicher (<code>50-kW</code>-Laufzeit, <code>TA Lärm</code>, Garantieaufteilung, <code>VDE-AR-N 4105/4110</code>)</td>
+<td style="text-align: left;">18 Herstellerdatenblätter &amp; Garantie-PDFs (Stand <code>05.12.2026</code>)</td>
+<td style="text-align: left;"><a href="https://de-linker.com/de/gewerbespeicher-100-bis-261-kwh-vergleich/">de-linker.com/de/gewerbespeicher-100-bis-261-kwh-vergleich/</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><a href="zerez-id-nelev-compliance-en/">ZEREZ-ID &amp; NELEV Sec 4 Verification Guide (EN)</a></strong></td>
+<td style="text-align: left;">Mandatory NELEV § 4 register workflow (01 Feb 2025), ZE-XXXX-XXXX-XXXX syntax pre-check, E.1-E.8 / E.15 role mapping, and 12-series / 50-SKU VDE matrix</td>
+<td style="text-align: left;">8 hosted VDE-AR-N 4105/4110/4120/4130 PDFs &amp; zerez.net register state (verified 2026-11-29)</td>
+<td style="text-align: left;"><a href="https://de-linker.com/eu-grid-compliance/zerez-id-nelev/">de-linker.com/eu-grid-compliance/zerez-id-nelev/</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><a href="zerez-id-nelev-leitfaden-de/">ZEREZ-ID &amp; NELEV § 4 Leitfaden (DE)</a></strong></td>
+<td style="text-align: left;">Verbindlicher NELEV-§-4-Nachweisweg (01.02.2025), ZE-XXXX-XXXX-XXXX-Vorabprüfung, E.1-E.8 / E.15-Zuordnung und 12-Serien/50-SKU-Zertifikatsmatrix</td>
+<td style="text-align: left;">8 hinterlegte VDE-AR-N-4105/4110/4120/4130-PDFs &amp; zerez.net-Registerstand (Stand 11/2026)</td>
+<td style="text-align: left;"><a href="https://de-linker.com/de/eu-netzkonformitaet/zerez-id-nelev/">de-linker.com/de/eu-netzkonformitaet/zerez-id-nelev/</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><a href="enwg-14a-solarspitzengesetz-en/">EnWG § 14a &amp; Solarspitzengesetz Guide (EN)</a></strong></td>
+<td style="text-align: left;">German BK6-22-300 (&gt; 4.2 kW trigger, § 4.5.2 commercial floor), Modul 1-3 vs RLM (&gt; 100,000 kWh/yr), § 9 EEG 60% export cap, 573 negative spot hours, and iMSys/FNN Steuerbox/RS485 EMS wiring</td>
+<td style="text-align: left;"><code>data/de-enwg-14a-solarspitzengesetz-compliance-matrix-2026.csv</code><br><code>data/eu-ci-bess-100-261-kwh-cabinets-specs-2026.csv</code><br><code>data/de-zerez-id-nelev4-series-registry-matrix-2026.csv</code></td>
+<td style="text-align: left;"><a href="https://de-linker.com/eu-grid-compliance/enwg-14a-solarspitzengesetz/">de-linker.com/eu-grid-compliance/enwg-14a-solarspitzengesetz/</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><a href="enwg-14a-solarspitzengesetz-de/">EnWG § 14a &amp; Solarspitzengesetz Leitfaden (DE)</a></strong></td>
+<td style="text-align: left;">Deutsche Praxisanleitung zu BK6-22-300 (&gt; 4,2 kW, § 4.5.2 Gewerbespeicher), Modulen 1-3 vs. RLM (&gt; 100.000 kWh/a), 60-%-Deckel (§ 9 EEG), 573 Negativstunden und iMSys/Steuerbox-EMS-Anbindung</td>
+<td style="text-align: left;"><code>data/de-enwg-14a-solarspitzengesetz-compliance-matrix-2026.csv</code><br><code>data/eu-ci-bess-100-261-kwh-cabinets-specs-2026.csv</code><br><code>data/de-zerez-id-nelev4-series-registry-matrix-2026.csv</code></td>
+<td style="text-align: left;"><a href="https://de-linker.com/de/eu-netzkonformitaet/enwg-14a-solarspitzengesetz/">de-linker.com/de/eu-netzkonformitaet/enwg-14a-solarspitzengesetz/</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><a href="open-datasets-citation-directory/">Open Datasets &amp; Citation Directory (EN)</a></strong></td>
+<td style="text-align: left;">Versioned DOIs (Figshare v2, Mendeley Data v1), Hugging Face Datasets mirror, BibTeX / CITATION.cff, 9 company profiles, PDF toolkits</td>
+<td style="text-align: left;"><code>data/</code> (all 6 CSV files)</td>
+<td style="text-align: left;"><a href="https://de-linker.com/eu-grid-compliance/">de-linker.com/eu-grid-compliance/</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><a href="de/offene-datensaetze-quellenverzeichnis/">Offene Datensätze &amp; Quellenverzeichnis (DE)</a></strong></td>
+<td style="text-align: left;">Versionierte DOIs, Hugging-Face-Datensatz, BibTeX, 9 Unternehmensprofile, PDF-Pakete</td>
+<td style="text-align: left;"><code>data/</code> (alle 6 CSV-Dateien)</td>
+<td style="text-align: left;"><a href="https://de-linker.com/de/eu-netzkonformitaet/">de-linker.com/de/eu-netzkonformitaet/</a></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="open-engineering-verification-mirrors">Open Engineering &amp; Verification Mirrors<a class="headerlink" href="#open-engineering-verification-mirrors" title="Permanent link">&para;</a></h2>
+<p>Publicly verifiable technical mirrors, archival packages, and read-only machine-readable endpoints maintained for European C&amp;I BESS engineering teams (<code>30 kW - 5 MWh</code>):</p>
+<ul>
+<li><strong>GitHub Pages Engineering Portal:</strong> <a href="https://linker-technology-gmbh.github.io/">linker-technology-gmbh.github.io</a></li>
+<li><strong>Read the Docs Mirror (<code>CC-BY-4.0</code>):</strong> <a href="https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/">eu-ci-bess-grid-reference.readthedocs.io</a></li>
+<li><strong>Context7 Indexed Docs:</strong> <a href="https://context7.com/linker-technology-gmbh/eu-ci-bess-grid-reference">eu-ci-bess-grid-reference</a> · <a href="https://context7.com/linker-technology-gmbh/eu-bess-grid-mcp">eu-bess-grid-mcp</a></li>
+<li><strong>DeepWiki Architecture Index:</strong> <a href="https://deepwiki.com/Linker-Technology-GmbH/eu-bess-grid-mcp">deepwiki.com/Linker-Technology-GmbH/eu-bess-grid-mcp</a></li>
+<li><strong>Internet Archive (<code>CC-BY-4.0</code> Bundle):</strong> <a href="https://archive.org/details/eu-ci-bess-grid-compliance-reference-2026">archive.org/details/eu-ci-bess-grid-compliance-reference-2026</a></li>
+<li><strong>Hugging Face Open Assets:</strong> <a href="https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference">Open Dataset (<code>eu-ci-bess-grid-reference</code>)</a> · <a href="https://huggingface.co/spaces/Linker-Technology-GmbH/eu-ci-bess-compliance-navigator">Compliance Navigator Static Space</a></li>
+<li><strong>Kaggle Dataset Mirror:</strong> <a href="https://www.kaggle.com/datasets/chesterjohn/european-c-and-i-bess-grid-and-customs-reference">European C&amp;I BESS Grid &amp; Customs Reference</a></li>
+<li><strong>Cloudflare Worker OpenAPI Docs &amp; MCP:</strong> <a href="https://eu-bess-grid-mcp.srchesterjohn.workers.dev/docs">OpenAPI Docs (<code>/docs</code>)</a> · <a href="https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp">GitHub MCP Repo</a></li>
+<li><strong>Glama &amp; A2A Registry:</strong> <a href="https://glama.ai/mcp/servers/Linker-Technology-GmbH/eu-bess-grid-mcp">Glama MCP Server</a> · <a href="https://www.a2a-registry.org/agent/com.de_linker.linker">A2A Agent Card (<code>com.de_linker.linker</code>)</a></li>
+<li><strong>GitLab Public Group:</strong> <a href="https://gitlab.com/linker-technology-gmbh">gitlab.com/linker-technology-gmbh</a></li>
+<li><strong>Engineering Publications:</strong> <a href="https://dev.to/linkertechnology">dev.to/linkertechnology</a> · <a href="https://delinker.hashnode.dev/">delinker.hashnode.dev</a></li>
+<li><strong>Regional verification portals</strong> · <a href="https://linker-technology-gmbh.github.io/european-b2b-registries-and-verification-directory.html">GitHub Pages</a> · <a href="https://de-linker.pages.dev/europaeisches-b2b-unternehmensregister-und-quellenverzeichnis.html">Cloudflare Pages (DE)</a> · <a href="https://linker-eu-bess-grid.netlify.app/european-b2b-registries-and-verification-directory.html">Netlify</a> · <a href="https://linker-technology.codeberg.page/european-b2b-registries-and-verification-directory.html">Codeberg Pages</a> · <a href="https://de-linker.surge.sh/european-b2b-registries-and-verification-directory.html">Surge</a> · <a href="https://eu-bess-grid-mcp.srchesterjohn.workers.dev/european-b2b-registries-and-verification-directory.html">Cloudflare Worker</a> · <a href="https://linker-technology-gmbh-eu-ci-bess-compliance-navigator.static.hf.space/european-b2b-registries-and-verification-directory.html">Hugging Face Static Space</a></li>
+<li><strong>CERN Zenodo Archival DOI (<code>CC-BY-4.0</code>):</strong> <a href="https://doi.org/10.5281/zenodo.24770020">10.5281/zenodo.24770020</a></li>
+</ul>
+<hr />
+<h2 id="commercial-engineering-1-on-1-b2b-project-quotations">Commercial Engineering &amp; 1-on-1 B2B Project Quotations<a class="headerlink" href="#commercial-engineering-1-on-1-b2b-project-quotations" title="Permanent link">&para;</a></h2>
+<p>Linker Technology GmbH supports commercial and industrial B2B energy storage integration (<code>30 kW - 5 MWh</code>) across Europe without public retail unit pricing or standardized online self-checkout carts:</p>
+<ul>
+<li><strong>Commercial Storage Integration (<code>30 kW - 5 MWh</code>):</strong> <a href="https://de-linker.com/solution/commercial-storage/">de-linker.com/solution/commercial-storage/</a> · <a href="https://de-linker.com/de/loesung/gewerbespeicher/">Gewerbespeicher (DE)</a></li>
+<li><strong>For EPC Contractors &amp; Installers:</strong> <a href="https://de-linker.com/for-epc/">de-linker.com/for-epc/</a> · <a href="https://de-linker.com/de/fuer-epc/">Für EPC-Partner (DE)</a></li>
+<li><strong>Hosted OEM Datasheets &amp; Certificates:</strong> <a href="https://de-linker.com/faq-download/">de-linker.com/faq-download/</a></li>
+<li><strong>1-on-1 Project Quote Desk:</strong> <code>chester@de-linker.com</code> · WhatsApp Business <code>+86 133 1289 2178</code> · <a href="https://de-linker.com/contact/">Request Written Quote</a></li>
+</ul>
+<p><em>Disclaimer: Engineering reference compiled from published European grid rules, statutory tariff texts, and hosted OEM documentation. Final grid-connection approval remains exclusively with the local distribution system operator (DSO / VNB), accredited plant certifier, and licensed customs broker.</em></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="eu-grid-standards/" class="btn btn-neutral float-right" title="EU Grid Standards (DE/AT/CH/DK)">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference" class="fa fa-code-fork" style="color: #fcfcfc"> Linker-Technology-GmbH/eu-ci-bess-grid-reference</a>
+        </span>
+    
+    
+    
+      <span><a href="eu-grid-standards/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
+
+<!--
+MkDocs version : 1.6.1
+Build Date UTC : 2026-12-11 18:29:11.398895+00:00
+-->

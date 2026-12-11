@@ -1,0 +1,155 @@
+/* Track 2 (T2-A): Tasmota admonitions + OpenEnergyMonitor visuals + MicroPython compact tables */
+
+/* 1. Prevent ReadTheDocs default nowrap tables from overflowing horizontally */
+.wy-table-responsive {
+  overflow-x: auto;
+  margin-bottom: 1.4rem;
+}
+
+.wy-table-responsive table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.wy-table-responsive table td,
+.wy-table-responsive table th {
+  white-space: normal !important;
+  word-break: break-word;
+  padding: 9px 12px;
+  vertical-align: top;
+  border: 1px solid #e1e4e5;
+}
+
+.wy-table-responsive table thead th {
+  background-color: #1f2937;
+  color: #ffffff;
+  font-weight: 600;
+  border-color: #1f2937;
+}
+
+.wy-table-responsive table tbody tr:nth-child(even) {
+  background-color: #f6f8fa;
+}
+
+/* 2. Tasmota-style high-contrast stacked info (blue) & warning (red) callouts */
+.rst-content .admonition {
+  border-radius: 5px;
+  padding: 0;
+  margin: 0 0 14px 0;
+  border: 1px solid transparent;
+  box-shadow: none;
+}
+
+.rst-content .admonition .admonition-title {
+  margin: 0;
+  padding: 8px 14px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  border-radius: 4px 4px 0 0;
+}
+
+.rst-content .admonition p:not(.admonition-title) {
+  padding: 10px 14px 12px 14px;
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #1f2937;
+}
+
+.rst-content .admonition.info {
+  background-color: rgba(0, 151, 230, 0.08);
+  border-color: #0284c7;
+  border-left: 4px solid #0284c7;
+}
+
+.rst-content .admonition.info .admonition-title {
+  background-color: rgba(2, 132, 199, 0.14);
+  color: #075985;
+}
+
+.rst-content .admonition.warning {
+  background-color: rgba(220, 38, 38, 0.07);
+  border-color: #dc2626;
+  border-left: 4px solid #dc2626;
+}
+
+.rst-content .admonition.warning .admonition-title {
+  background-color: rgba(220, 38, 38, 0.14);
+  color: #991b1b;
+}
+
+/* 3. OpenEnergyMonitor crisp figure framing & captions */
+.rst-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #e1e4e5;
+  border-radius: 4px;
+  padding: 4px;
+  background-color: #ffffff;
+  margin: 1rem 0 0.4rem 0;
+}
+
+/* 4. Tighter sub-heading hierarchy for 9 brand TOC anchors */
+.rst-content h3 {
+  margin-top: 1.6rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid #eceff2;
+  color: #111827;
+}
+
+/* 5. Track 2 ZEREZ compliance callouts (danger=red, warning=amber, note=blue) & ASCII flow block */
+.rst-content .admonition ul,
+.rst-content .admonition ol {
+  padding: 6px 14px 12px 30px;
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #1f2937;
+}
+
+.rst-content .admonition pre {
+  margin: 8px 14px 12px 14px;
+}
+
+.rst-content .admonition.danger {
+  background-color: rgba(220, 38, 38, 0.07);
+  border-color: #dc2626;
+  border-left: 4px solid #dc2626;
+}
+
+.rst-content .admonition.danger .admonition-title {
+  background-color: rgba(220, 38, 38, 0.14);
+  color: #991b1b;
+}
+
+.rst-content .admonition.warning {
+  background-color: rgba(217, 119, 6, 0.08);
+  border-color: #d97706;
+  border-left: 4px solid #d97706;
+}
+
+.rst-content .admonition.warning .admonition-title {
+  background-color: rgba(217, 119, 6, 0.16);
+  color: #92400e;
+}
+
+.rst-content .admonition.note {
+  background-color: rgba(14, 165, 233, 0.08);
+  border-color: #0284c7;
+  border-top: 3px solid #0284c7;
+  border-left: 4px solid #0284c7;
+}
+
+.rst-content .admonition.note .admonition-title {
+  background-color: rgba(2, 132, 199, 0.14);
+  color: #075985;
+}
+
+.rst-content pre code {
+  white-space: pre;
+  overflow-x: auto;
+  line-height: 1.38;
+}

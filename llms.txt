@@ -1,0 +1,34 @@
+# EU C&I BESS Grid Compliance & Compatibility Reference
+
+> Open CC-BY-4.0 engineering reference for European commercial & industrial battery energy storage systems (30 kW - 5 MWh): VDE-AR-N 4105 vs 4110, DE/AT/CH/DK boundaries, EU CN 2026 & ADR transport, OEM compatibility, and 100-261 kWh outdoor cabinet benchmarks (EN/DE).
+
+Open CC-BY-4.0 technical reference maintained by Linker Technology GmbH (Barleben, Germany) for European commercial and industrial BESS (30 kW - 5 MWh) grid compliance, customs classification, verified OEM inverter-battery pairings, and 100-261 kWh outdoor commercial cabinet benchmarks (EN/DE). B2B inquiries: chester@de-linker.com.
+
+## Core Engineering Guides
+
+- [Overview](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/index.md): Overview, authoritative de-linker.com hubs, and machine-readable DOI/MCP links
+- [EU Grid Standards (DE/AT/CH/DK)](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/eu-grid-standards/index.md): German VDE-AR-N 4105 vs 4110 thresholds and DE/AT/CH/DK grid boundaries
+- [EU CN 2026 Customs & ADR Transport](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/cn2026-adr-customs/index.md): EU CN 2026 HS tariff codes and ADR UN 3480/3481 classifications
+- [C&I Inverter-Battery Compatibility](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/inverter-battery-compatibility/index.md): Released GoodWe/SAJ/Pylontech C&I pairings and mandatory meter/SEC3000C/STS rules
+
+## Commercial Cabinet Benchmarks (100-261 kWh)
+
+- [100-261 kWh Outdoor Cabinets (EN)](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/ci-battery-cabinets-100-261-kwh-en/index.md): Datasheet-verified EN quick reference for 8 brands / 9 European 100-261 kWh outdoor C&I battery cabinets (50 kW 4h runtime, TA Laerm, warranties, VDE 4105/4110)
+- [Gewerbespeicher 100-261 kWh (DE)](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/gewerbespeicher-100-261-kwh-de/index.md): Datenblattgepruefte DE-Kurzreferenz zu 8 Marken / 9 Outdoor-Gewerbespeichern 100-261 kWh (50-kW-Laufzeit, TA Laerm, Garantien, VDE 4105/4110)
+
+## Grid Compliance & ZEREZ-ID Reference (NELEV Sec 4)
+
+- [ZEREZ-ID & NELEV Sec 4 Guide (EN)](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/zerez-id-nelev-compliance-en/index.md): German NELEV Sec 4 ZEREZ-ID verification workflow, syntax pre-check, VDE-AR-N 4105/4110 E.1-E.8 mapping, and 12-series/50-SKU certificate matrix (EN)
+- [ZEREZ-ID & NELEV § 4 Leitfaden (DE)](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/zerez-id-nelev-leitfaden-de/index.md): Deutscher Leitfaden zu ZEREZ-ID und NELEV Paragraph 4 mit Vorabpruefung, VDE-AR-N-4105/4110-Formularzuordnung (E.1-E.8) und 12-Serien/50-SKU-Zertifikatsmatrix (DE)
+
+## EnWG Sec 14a & Solarspitzengesetz Reference
+
+- [EnWG § 14a & Solarspitzengesetz Guide (EN)](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/enwg-14a-solarspitzengesetz-en/index.md): German EnWG Sec 14a (> 4.2 kW trigger, Sec 4.5.2 commercial floor, Modules 1-3, RLM) and Solarspitzengesetz (Sec 9 EEG 60% cap, Sec 51 negative prices, iMSys/Steuerbox-EMS wiring) engineering guide (EN)
+- [EnWG § 14a & Solarspitzengesetz Leitfaden (DE)](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/enwg-14a-solarspitzengesetz-de/index.md): Deutscher Praxisleitfaden zu EnWG Paragraph 14a (> 4,2 kW, Module 1-3, RLM) und Solarspitzengesetz (60-%-Grenze, Negativpreise, iMSys/Steuerbox-EMS-Kopplung) (DE)
+
+## Open Datasets, DOIs & Citation Directory
+
+- [Open Datasets & Citation Directory (EN)](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/open-datasets-citation-directory/index.md): Registry of Figshare v2 (DOI 10.6084/m9.figshare.35233933.v2), Mendeley Data v1 (DOI 10.17632/hr3xxt24r8.1) and Hugging Face Datasets records, six repository CSV summaries, BibTeX and CITATION.cff, nine verified company profiles and engineering PDF toolkits (EN)
+- [Offene Datensätze & Quellenverzeichnis (DE)](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/de/offene-datensaetze-quellenverzeichnis/index.md): Verzeichnis der offenen Datensaetze und DOIs (Figshare v2, Mendeley Data v1, Hugging Face Datasets), sechs CSV-Zusammenfassungen, BibTeX, neun gepruefte Unternehmensprofile und Engineering-PDFs (DE)
+- [European B2B Registries & Verification Index (206)](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/european-b2b-registries-directory/index.md): Consolidated 206-record European B2B commercial registries (HRB 33824), academic DOIs, open datasets, and public Google Sheet verification directory (EN/DE)
+
