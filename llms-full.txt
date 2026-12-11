@@ -1946,6 +1946,37 @@ The directory contains 206 source records for engineers and purchasing teams che
 
 \[Public verification spreadsheet\](https://docs.google.com/spreadsheets/d/e/2PACX-1vRy0bPlAzFiEXMJeNmhOlePh58yGEXQtGMXf\_-*adtpuV2_XaRAuW10UX5MoIGWrkSkt6A6cIn4Lwnk/pubhtml\](https://docs.google.com/spreadsheets/d/e/2PACX-1vRy0bPlAzFiEXMJeNmhOlePh58yGEXQtGMXf*-\_adtpuV2_XaRAuW10UX5MoIGWrkSkt6A6cIn4Lwnk/pubhtml)
 
+## Equipment and grid references
+
+Start with the grid connection guide, then check the compatibility matrix and the exact model designation. A manufacturer listing alone does not establish a pairing.
+
+- [Company and engineering portal](https://de-linker.com/)
+- [Commercial storage systems](https://de-linker.com/solution/commercial-storage/)
+- [EU grid compliance](https://de-linker.com/eu-grid-compliance/)
+- [Inverter and battery compatibility](https://de-linker.com/inverter-battery-compatibility/)
+- [GoodWe compatibility matrix](https://de-linker.com/inverter-battery-compatibility/goodwe/)
+- [SAJ compatibility matrix](https://de-linker.com/inverter-battery-compatibility/saj/)
+- [Pylontech compatibility matrix](https://de-linker.com/inverter-battery-compatibility/pylontech/)
+- [GoodWe equipment range](https://de-linker.com/brand/goodwe/)
+- [SAJ equipment range](https://de-linker.com/brand/saj/)
+- [Pylontech equipment range](https://de-linker.com/brand/pylontech/)
+- [CHINT equipment range](https://de-linker.com/brand/chint/)
+- [Equipment catalogue](https://de-linker.com/products/)
+- [GoodWe GW125/261-ESA-LCN-G10](https://de-linker.com/product/goodwe-esa-gw125-261-esa-lcn-g10/)
+- [SAJ CHS2-50K-T6-X](https://de-linker.com/product/saj-chs2-50k-t6-x/)
+- [Pylontech OPTIM US L260-OMNI](https://de-linker.com/product/pylontech-optim-us-l260-omni/)
+- [GoodWe GW100K-ET-G10](https://de-linker.com/product/goodwe-gw100k-et-g10/)
+- [VDE 4105 and 4110 thresholds](https://de-linker.com/eu-grid-compliance/vde-ar-n-4105-vs-4110/)
+- [Grid requirements in DE, AT, CH and DK](https://de-linker.com/eu-grid-compliance/de-at-ch-dk-boundaries/)
+- [EnWG § 14a and grid charging](https://de-linker.com/eu-grid-compliance/enwg-14a-solarspitzengesetz/)
+- [ZEREZ-ID and NELEV](https://de-linker.com/eu-grid-compliance/zerez-id-nelev/)
+- [100-261 kWh cabinet comparison](https://de-linker.com/commercial-battery-storage-cabinet-100-261-kwh-europe/)
+- [Three-phase hybrid inverter comparison](https://de-linker.com/sungrow-sh10rt-sh15t-vs-goodwe-saj-three-phase/)
+- [Commissioning checklist](https://de-linker.com/solar-plus-storage-commissioning-checklist/)
+- [Commercial battery systems](https://de-linker.com/product-category/commercial-storage/battery-systems/)
+- [SAJ H2-25K-T3](https://de-linker.com/product/saj-h2-25k-t3/)
+- [CHINT DTSU666](https://de-linker.com/product/chint-dtsu666/)
+
 ## Regional verification portals
 
 - [linker-technology-gmbh.github.io](https://linker-technology-gmbh.github.io/)
