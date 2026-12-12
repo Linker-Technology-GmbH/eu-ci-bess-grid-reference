@@ -1,6 +1,6 @@
 # Offene Datensätze, DOI-Register & externes Quellenverzeichnis (2026)
 
-Im [Quellenverzeichnis mit 235 Einträgen](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/european-b2b-registries-directory/index.md) finden Sie die vier Quellengruppen. [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/) · [Englisches Seitenverzeichnis](https://de-linker.com/sitemap/)
+Im [Quellenverzeichnis mit 232 Einträgen](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/european-b2b-registries-directory/index.md) finden Sie die vier Quellengruppen. [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/) · [Englisches Seitenverzeichnis](https://de-linker.com/sitemap/)
 
 [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/) · [Englisches Seitenverzeichnis](https://de-linker.com/sitemap/)
 

@@ -1,6 +1,6 @@
 # Open Datasets, DOI Registry & External Citation Directory (2026)
 
-[235 public records](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/european-b2b-registries-directory/index.md) in four groups. [English site directory](https://de-linker.com/sitemap/) · [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/)
+[232 public records](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/european-b2b-registries-directory/index.md) in four groups. [English site directory](https://de-linker.com/sitemap/) · [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/)
 
 [English site directory](https://de-linker.com/sitemap/) · [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/)
 

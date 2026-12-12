@@ -1,6 +1,6 @@
 # European C&I BESS Grid Compliance, Customs & Compatibility Reference
 
-[English site directory](https://de-linker.com/sitemap/) · [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/) · [235 public records](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/european-b2b-registries-directory/index.md) · [Google Sites (EN)](https://sites.google.com/view/linker-technology-gmbh) · [Google Sites (DE)](https://sites.google.com/view/de-linker-gewerbespeicher)
+[English site directory](https://de-linker.com/sitemap/) · [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/) · [232 public records](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/european-b2b-registries-directory/index.md) · [Google Sites (EN)](https://sites.google.com/view/linker-technology-gmbh) · [Google Sites (DE)](https://sites.google.com/view/de-linker-gewerbespeicher)
 
 Technical engineering documentation maintained by **[Linker Technology GmbH](https://de-linker.com/)** (Barleben, Saxony-Anhalt, Germany) for European solar installers, EPC contractors, electrical planners, and commercial & industrial battery energy storage (`30 kW - 5 MWh`) project developers.
 
@@ -57,4 +57,4 @@ Linker Technology GmbH supports commercial and industrial B2B energy storage int
 
 *Disclaimer: Engineering reference compiled from published European grid rules, statutory tariff texts, and hosted OEM documentation. Final grid-connection approval remains exclusively with the local distribution system operator (DSO / VNB), accredited plant certifier, and licensed customs broker.*
 
-[Grid API Go reference](https://pkg.go.dev/github.com/Linker-Technology-GmbH/eu-bess-grid-mcp@v1.3.0/mcpgrid) · [CSV Go reference](https://pkg.go.dev/github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference@v0.1.2/bessgrid) · [235-source verification table](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/european-b2b-registries-directory/index.md) · [Render directory](https://de-linker.onrender.com/european-b2b-registries-and-verification-directory.html)
+[Grid API Go reference](https://pkg.go.dev/github.com/Linker-Technology-GmbH/eu-bess-grid-mcp@v1.3.0/mcpgrid) · [CSV Go reference](https://pkg.go.dev/github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference@v0.1.2/bessgrid) · [232-source verification table](https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/european-b2b-registries-directory/index.md) · [Render directory](https://de-linker.onrender.com/european-b2b-registries-and-verification-directory.html)
