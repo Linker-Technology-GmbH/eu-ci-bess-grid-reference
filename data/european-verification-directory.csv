@@ -124,7 +124,6 @@ category,name,url
 1_Datasets_Specs_MCP,Hugging Face Static Space (EU C&I BESS Compliance Navigator),https://huggingface.co/spaces/Linker-Technology-GmbH/eu-ci-bess-compliance-navigator
 1_Datasets_Specs_MCP,Hugging Face Static Edge Portal (.static.hf.space),https://linker-technology-gmbh-eu-ci-bess-compliance-navigator.static.hf.space/
 1_Datasets_Specs_MCP,Context7 AI Documentation Index (llms-full.txt),https://context7.com/llmstxt/de-linker_llms-full_txt
-1_Datasets_Specs_MCP,Jupyter nbviewer Executed Grid & Registry Notebook,https://nbviewer.org/github/Linker-Technology-GmbH/eu-ci-bess-grid-reference/blob/main/notebooks/eu-ci-bess-100-261kwh-enwg14a-and-86-registries.ipynb
 1_Datasets_Specs_MCP,Google Colab Interactive Grid & Registry Notebook,https://colab.research.google.com/github/Linker-Technology-GmbH/eu-ci-bess-grid-reference/blob/main/notebooks/eu-ci-bess-100-261kwh-enwg14a-and-86-registries.ipynb
 1_Datasets_Specs_MCP,Postman Public Workspace (EU C&I BESS Grid Compliance API),https://www.postman.com/linker-technology-4200618/eu-c-i-bess-grid-compliance-api/overview
 1_Datasets_Specs_MCP,Glama MCP Connector (eu-bess-grid-mcp),https://glama.ai/mcp/connectors/io.github.Linker-Technology-GmbH/eu-bess-grid-mcp
@@ -205,13 +204,8 @@ category,name,url
 3_Engineering_Notes_Hubs,Hugging Face Static Edge Directory (202+ European Records),https://linker-technology-gmbh-eu-ci-bess-compliance-navigator.static.hf.space/european-b2b-registries-and-verification-directory.html
 1_Datasets_Specs_MCP,Hugging Face Dataset CSV: 202 Verified European B2B & Grid Records,https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference/blob/main/data/european-verification-directory-202-records.csv
 3_Engineering_Notes_Hubs,Hashnode: EnWG Section 14a & Solarspitzengesetz 60% Export Cap in Python,https://delinker.hashnode.dev/enwg-section-14a-solarspitzengesetz-midday-60-export-cap-absorption-bk6-22-300-grid-charge-floor-in-python
-1_Datasets_Specs_MCP,Google Sheets Published Master Matrix: European C&I BESS Verification Index,https://docs.google.com/spreadsheets/d/e/2PACX-1vRy0bPlAzFiEXMJeNmhOlePh58yGEXQtGMXf_-_adtpuV2_XaRAuW10UX5MoIGWrkSkt6A6cIn4Lwnk/pubhtml
-3_Engineering_Notes_Hubs,Google Docs Published Technical Reference (EN): 2026 EU C&I BESS Grid & OEM Verification,https://docs.google.com/document/d/e/2PACX-1vQ5oXMIBaUbHv_20uEZr3dhWdmZWl1xG2Moq2qEdAZ9r6RvkVPWaV1AbctGoSQz7QVdBRLyDG33SzDb/pub
-3_Engineering_Notes_Hubs,Google Docs Published Fachreferenz (DE): 2026 Gewerbespeicher-Netzkonformitaet & Quellenverzeichnis,https://docs.google.com/document/d/e/2PACX-1vQAMD2OpxRNzaZkvNMgbE6a9tzIH8DC6_Qq3uxfYpMPhSNJqrWE1Oh1hFXBkrfWnanN4jkwYArfriNu/pub
 3_Engineering_Notes_Hubs,Bitbucket Static Edge Portal: EU C&I BESS Grid Reference (EN),https://linker-technology.bitbucket.io/
 3_Engineering_Notes_Hubs,Bitbucket Static Edge Directory: European B2B Registries & References,https://linker-technology.bitbucket.io/european-b2b-registries-and-verification-directory.html
-3_Engineering_Notes_Hubs,SourceForge Project Web Portal: EU C&I BESS Grid Reference (EN),https://linker-eu-bess-grid.sourceforge.io/
-3_Engineering_Notes_Hubs,SourceForge Project Web Directory: European B2B Registries & References,https://linker-eu-bess-grid.sourceforge.io/european-b2b-registries-and-verification-directory.html
 3_Engineering_Notes_Hubs,Cloudflare Pages English Static Portal: EU C&I BESS Grid,https://eu-ci-bess-grid.pages.dev/
 3_Engineering_Notes_Hubs,Cloudflare Pages English Directory: European B2B Registries & References,https://eu-ci-bess-grid.pages.dev/european-b2b-registries-and-verification-directory.html
 3_Engineering_Notes_Hubs,Cloudflare Pages DACH Portal: Gewerbespeicher & EU-Netzkonformitaet (DE),https://de-linker-gewerbespeicher.pages.dev/
@@ -234,3 +228,6 @@ category,name,url
 1_Datasets_Specs_MCP,GitHub Project Pages: EU CN 2026 Tariff & ADR UN 3480/3536 Classification,https://linker-technology-gmbh.github.io/eu-ci-bess-grid-reference/cn2026-adr-customs/
 1_Datasets_Specs_MCP,GitHub Project Pages Developer Portal: EU BESS Grid MCP & OpenAPI 3.1,https://linker-technology-gmbh.github.io/eu-bess-grid-mcp/
 2_EU_DE_B2B_Registries,GitHub Project Pages MCP Verification Directory,https://linker-technology-gmbh.github.io/eu-bess-grid-mcp/european-b2b-registries-and-verification-directory.html
+1_Datasets_Specs_MCP,Go Official Package Docs (pkg.go.dev): eu-bess-grid-mcp@v1.3.0/mcpgrid (106 Canonical Links),https://pkg.go.dev/github.com/Linker-Technology-GmbH/eu-bess-grid-mcp@v1.3.0/mcpgrid
+1_Datasets_Specs_MCP,GitHub Official Release: eu-ci-bess-grid-reference v0.1.2,https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference/releases/tag/v0.1.2
+1_Datasets_Specs_MCP,GitHub Official Release: eu-bess-grid-mcp v1.3.0,https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp/releases/tag/v1.3.0

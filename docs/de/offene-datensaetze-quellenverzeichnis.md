@@ -1,6 +1,6 @@
 # Offene Datensätze, DOI-Register & externes Quellenverzeichnis (2026)
 
-Im [Quellenverzeichnis mit 235 Einträgen](../european-b2b-registries-directory.md) finden Sie die vier Quellengruppen. <a href="https://de-linker.com/de/seitenverzeichnis/">Deutsches Seitenverzeichnis</a> · <a href="https://de-linker.com/sitemap/">Englisches Seitenverzeichnis</a>
+Im [Quellenverzeichnis mit 232 Einträgen](../european-b2b-registries-directory.md) finden Sie die vier Quellengruppen. <a href="https://de-linker.com/de/seitenverzeichnis/">Deutsches Seitenverzeichnis</a> · <a href="https://de-linker.com/sitemap/">Englisches Seitenverzeichnis</a>
 
 [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/) · [Englisches Seitenverzeichnis](https://de-linker.com/sitemap/)
 

@@ -1,6 +1,6 @@
 # Open Datasets, DOI Registry & External Citation Directory (2026)
 
-[235 public records](european-b2b-registries-directory.md) in four groups. <a href="https://de-linker.com/sitemap/">English site directory</a> · <a href="https://de-linker.com/de/seitenverzeichnis/">Deutsches Seitenverzeichnis</a>
+[232 public records](european-b2b-registries-directory.md) in four groups. <a href="https://de-linker.com/sitemap/">English site directory</a> · <a href="https://de-linker.com/de/seitenverzeichnis/">Deutsches Seitenverzeichnis</a>
 
 [English site directory](https://de-linker.com/sitemap/) · [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/)
 

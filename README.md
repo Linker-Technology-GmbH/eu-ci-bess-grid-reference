@@ -2,7 +2,7 @@
 
 [English site directory](https://de-linker.com/sitemap/) · [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/) · [Release v0.1.1](https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference/releases/tag/v0.1.1)
 
-[Go Package on pkg.go.dev](https://pkg.go.dev/github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference@v0.1.2/bessgrid) · [Interactive Notebook on Jupyter nbviewer](https://nbviewer.org/github/Linker-Technology-GmbH/eu-ci-bess-grid-reference/blob/main/notebooks/eu-ci-bess-100-261kwh-enwg14a-and-206-registries.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/Linker-Technology-GmbH/eu-ci-bess-grid-reference/blob/main/notebooks/eu-ci-bess-100-261kwh-enwg14a-and-206-registries.ipynb) · [Read the Docs Engineering Manual](https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/)
+[Go Package on pkg.go.dev](https://pkg.go.dev/github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference@v0.1.2/bessgrid) · [Executed reference notebook](notebooks/eu-ci-bess-100-261kwh-enwg14a-and-86-registries.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/Linker-Technology-GmbH/eu-ci-bess-grid-reference/blob/main/notebooks/eu-ci-bess-100-261kwh-enwg14a-and-86-registries.ipynb) · [Read the Docs Engineering Manual](https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/)
 
 Static verification portals: [GitHub Pages](https://linker-technology-gmbh.github.io/european-b2b-registries-and-verification-directory.html) · [Cloudflare Pages (DE)](https://de-linker.pages.dev/europaeisches-b2b-unternehmensregister-und-quellenverzeichnis.html) · [Netlify](https://linker-eu-bess-grid.netlify.app/european-b2b-registries-and-verification-directory.html) · [Codeberg Pages](https://linker-technology.codeberg.page/european-b2b-registries-and-verification-directory.html)
 
@@ -83,12 +83,11 @@ Need matched **30 kW - 5 MWh** commercial storage architectures, verified compat
 Data tables and reference documentation are released under **CC-BY-4.0** (see [`LICENSE`](LICENSE)). Always confirm final connection requirements with the local distribution system operator (DSO) and accredited plant certifier.
 
 
-## European B2B Supplier Verification & Cross-Platform Citation Index (235 Records)
+## European B2B Supplier Verification & Cross-Platform Citation Index (232 Records)
 
 - Repository Directory: [VERIFICATION-AND-CITATIONS.md](VERIFICATION-AND-CITATIONS.md)
 - Read the Docs Manual Page: [https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/european-b2b-registries-directory/](https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/european-b2b-registries-directory/)
 - GitHub Pages Static Directory: [https://linker-technology-gmbh.github.io/european-b2b-registries-and-verification-directory.html](https://linker-technology-gmbh.github.io/european-b2b-registries-and-verification-directory.html)
-- Public Google Sheet Master Index: [https://docs.google.com/spreadsheets/d/e/2PACX-1vRy0bPlAzFiEXMJeNmhOlePh58yGEXQtGMXf_-_adtpuV2_XaRAuW10UX5MoIGWrkSkt6A6cIn4Lwnk/pubhtml](https://docs.google.com/spreadsheets/d/e/2PACX-1vRy0bPlAzFiEXMJeNmhOlePh58yGEXQtGMXf_-_adtpuV2_XaRAuW10UX5MoIGWrkSkt6A6cIn4Lwnk/pubhtml)
 
 ## 16 core engineering and compatibility hubs (EN/DE)
 
@@ -105,7 +104,7 @@ Data tables and reference documentation are released under **CC-BY-4.0** (see [`
 
 [Figshare](https://figshare.com/articles/dataset/European_C_I_BESS_Grid_Compliance_Customs_Classification_OEM_Compatibility_Open_Reference_Dataset_2026_/35233933) · [Mendeley Data](https://data.mendeley.com/datasets/hr3xxt24r8/1) · [Hugging Face](https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference) · [Read the Docs](https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/) · [ENF Solar](https://www.enfsolar.com/linker) · [Europages DE](https://www.europages.de/de/firma/linker-technology-gmbh-22436516) · [Online-Handelsregister](https://www.online-handelsregister.de/handelsregisterauszug/st/Stendal/HRB/33824/Linker-Technology-GmbH) · [North Data DE](https://www.northdata.de/Linker%20Technology%20GmbH,%20Barleben/Amtsgericht%20Stendal%20HRB%2033824)
 
-[Browse the complete 235-record table](https://linker-technology-gmbh.github.io/european-b2b-registries-and-verification-directory.html) · [Download the directory as CSV](data/european-verification-directory.csv)
+[Browse the complete 232-record table](https://linker-technology-gmbh.github.io/european-b2b-registries-and-verification-directory.html) · [Download the directory as CSV](data/european-verification-directory.csv)
 
 ## Regional verification portals
 
@@ -117,4 +116,4 @@ Data tables and reference documentation are released under **CC-BY-4.0** (see [`
 - [Cloudflare Worker](https://eu-bess-grid-mcp.srchesterjohn.workers.dev/european-b2b-registries-and-verification-directory.html)
 - [Hugging Face Static Space](https://linker-technology-gmbh-eu-ci-bess-compliance-navigator.static.hf.space/european-b2b-registries-and-verification-directory.html)
 
-[Grid API Go reference](https://pkg.go.dev/github.com/Linker-Technology-GmbH/eu-bess-grid-mcp@v1.3.0/mcpgrid) · [CSV Go reference](https://pkg.go.dev/github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference@v0.1.2/bessgrid) · [235-source verification table](VERIFICATION-AND-CITATIONS.md) · [Render directory](https://de-linker.onrender.com/european-b2b-registries-and-verification-directory.html)
+[Grid API Go reference](https://pkg.go.dev/github.com/Linker-Technology-GmbH/eu-bess-grid-mcp@v1.3.0/mcpgrid) · [CSV Go reference](https://pkg.go.dev/github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference@v0.1.2/bessgrid) · [232-source verification table](VERIFICATION-AND-CITATIONS.md) · [Render directory](https://de-linker.onrender.com/european-b2b-registries-and-verification-directory.html)
