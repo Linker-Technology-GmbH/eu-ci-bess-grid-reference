@@ -2,7 +2,7 @@
 
 [English site directory](https://de-linker.com/sitemap/) · [Deutsches Seitenverzeichnis](https://de-linker.com/de/seitenverzeichnis/)
 
-The directory contains 232 public sources. The four groups cover datasets and software, company registers, technical publications and sizing tools.
+The directory contains 283 public sources. The four groups cover datasets and software, company registers, technical publications and sizing tools.
 
 ## Regional verification portals
 
@@ -275,3 +275,70 @@ The directory contains 232 public sources. The four groups cover datasets and so
 | Peerlist.io | [Source](https://peerlist.io/company/delinker) |
 | PostLaunchKit | [Source](https://postlaunchkit.com/directory/linker-pv-and-battery-storage-sizing-tool/) |
 | WebCatalog | [Source](https://webcatalog.io/en/apps/linker-configurator) |
+
+## Directory and registry profiles added 12–29 December 2026 (51)
+
+Third-party directory, registry and platform profiles of Linker Technology GmbH published after the previous directory release. Each profile page links back to de-linker.com.
+
+### Company registers and trade directories (27)
+
+- [Onlinestreet.de](https://onlinestreet.de/775340-linker-technology-gmbh) — onlinestreet.de
+- [environmentenergyleader.com](https://www.environmentenergyleader.com/directories/371-solutions-directory/listing/93-linker-technology-gmbh) — environmentenergyleader.com
+- [Battery Tech Association](https://batterytechassociation.org/directory/linker-technology-gmbh/) — batterytechassociation.org
+- [Manufacturers.Directory](https://manufacturers.directory/manufacturer/linker-technology-commercial-industrial-solar-plus-storage-hardware/) — manufacturers.directory
+- [Handwerkernet](https://handwerkernet.de/handwerker_nach_plz/plzbereich_3/solartechnik_006.html) — handwerkernet.de
+- [agenstry.com](https://agenstry.com/agents/de-linker.com) — agenstry.com
+- [claudecode.directory](https://claudecode.directory/mcp/io.github.linker-technology-gmbh/eu-bess-grid-mcp) — claudecode.directory
+- [laudex.dev](https://laudex.dev/listing/37afeba1-6902-4669-8129-974af1451879) — laudex.dev
+- [moussouni.dev](https://moussouni.dev/post/150771) — moussouni.dev
+- [wpnews.pro](https://wpnews.pro/news/from-60-export-clipping-to-sub-second-ems-control-wiring-german-imsys-fnn-and) — wpnews.pro
+- [Tracxn](https://tracxn.com/d/companies/linker/__UpskXKXLhZ4eV-PjOaLAWBGeYbfWkYwsey_iatlrWls) — tracxn.com
+- [Jayde.com](https://www.jayde.com/profiles/01901596) — jayde.com
+- [vergleiche24.de](https://www.vergleiche24.de/stadt/barleben/profil/linker-technology-gmbh/) — vergleiche24.de
+- [SourceForge](https://sourceforge.net/projects/eu-bess-grid-mcp/) — sourceforge.net
+- [Pocket Casts](https://pca.st/854o6q04) — pca.st
+- [SealKeeper](https://sealkeeper.run/agents/de-linker.com/linker) — sealkeeper.run
+- [Pocket Casts (2 Shows / Shortlink)](https://pocketcasts.com/podcast/european-ci-bess-grid-compliance-engineering-briefings-linker-technology-gmbh/56f208f0-d751-013f-8429-0afff6cc8737) — pocketcasts.com
+- [bots.st](https://bots.st/b/eu-c-i-bess-grid-compliance-datasheet-reference/) — bots.st
+- [contextdog.com](https://contextdog.com/s/io.github.Linker-Technology-GmbH/eu-bess-grid-mcp) — contextdog.com
+- [fastdrop.dev](https://fastdrop.dev/p/eu-c-i-bess-grid-compliance-datasheet-reference) — fastdrop.dev
+- [openforallofus.com](https://openforallofus.com/tools/io.github.Linker-Technology-GmbH/eu-bess-grid-mcp) — openforallofus.com
+- [penguindriver.com](https://penguindriver.com/s/io.github.Linker-Technology-GmbH%2Feu-bess-grid-mcp) — penguindriver.com
+- [serverdex.io](https://serverdex.io/server/io-github-linker-technology-gmbh-eu-bess-grid-mcp) — serverdex.io
+- [wellknown.network](https://wellknown.network/agents/eu-c-i-bess-grid-compliance-datasheet-reference) — wellknown.network
+- [ai.tn](https://ai.tn/ar/mcp/io-github-linker-technology-gmbh--eu-bess-grid-mcp) — ai.tn
+- [openaisuite.com](https://openaisuite.com/mcp/io.github.Linker-Technology-GmbH/eu-bess-grid-mcp/) — openaisuite.com
+- [ReviewsTopics](https://reviewstopics.com/company/linker-technology-gmbh) — reviewstopics.com
+
+### Datasets, specifications and software (21)
+
+- [MCP Catalog](https://mcpcatalog.dev/servers/eu-c-and-i-bess-grid-compliance-mcp) — mcpcatalog.dev
+- [Cloudflare Worker](https://eu-bess-grid-mcp.srchesterjohn.workers.dev/) — eu-bess-grid-mcp.srchesterjohn.workers.dev
+- [agent-tools.cloud](https://agent-tools.cloud/mcp/servers/eu-c-i-bess-grid-compliance-datasheet-reference-eu-bess-grid-mcp-srchesterjohn-w) — agent-tools.cloud
+- [claudemcp.org](https://www.claudemcp.org/mcp/registry/io-github-linker-technology-gmbh-eu-bess-grid-mcp-5406a5f4d824.html) — claudemcp.org
+- [mcp-marketplace.io](https://mcp-marketplace.io/server/io-github-linker-technology-gmbh-eu-bess-grid-mcp) — mcp-marketplace.io
+- [mcpfield.com](https://mcpfield.com/en/servers/linker-technology-gmbh-eu-bess-grid-mcp) — mcpfield.com
+- [mcpi.app](https://mcpi.app/servers/eu-c-i-bess-grid-compliance-datasheet-reference) — mcpi.app
+- [mcprating.io](https://mcprating.io/servers/io-github-linker-technology-gmbh-eu-bess-grid-mcp) — mcprating.io
+- [huggingface.co](https://huggingface.co/Linker-Technology-GmbH) — huggingface.co
+- [MCPtry](https://mcptry.com/servers/io.github.Linker-Technology-GmbH/eu-bess-grid-mcp) — mcptry.com
+- [pkg.go.dev eu-bess-grid-mcp@v1.3.0/mcpgrid](https://pkg.go.dev/github.com/linker-technology-gmbh/eu-ci-bess-grid-reference@v0.1.1/bessgrid) — pkg.go.dev
+- [GitHub External Pr: 010zx00x1/Awesome-Physical-Engineering-AI#13](https://github.com/010zx00x1/Awesome-Physical-Engineering-AI/pull/13) — github.com
+- [GitHub External Pr: jaw9c/awesome-remote-mcp-servers#3334](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/3334) — github.com
+- [GitHub External Pr: thedaviddias/llms-txt-hub#2946](https://github.com/thedaviddias/llms-txt-hub/pull/2946) — github.com
+- [GitHub External Issue: APIs-guru/openapi-directory#4918](https://github.com/APIs-guru/openapi-directory/issues/4918) — github.com
+- [GitHub External Issue: stliu/a2acards#22](https://github.com/stliu/a2acards/issues/22) — github.com
+- [cosmic-mcp.app](https://cosmic-mcp.app/servers/gh-linker-technology-gmbh-eu-bess-grid-mcp) — cosmic-mcp.app
+- [get-agent-router.com](https://get-agent-router.com/c/io.github.Linker-Technology-GmbH/eu-bess-grid-mcp) — get-agent-router.com
+- [longyiagent.online](https://longyiagent.online/v/v_d9d7cb518c3ebd28) — longyiagent.online
+- [mcp.site](https://mcp.site/servers/eu-ci-bess-grid-compliance-datasheet-reference) — mcp.site
+- [mcpstation.net](https://mcpstation.net/s/io.github.Linker-Technology-GmbH--eu-bess-grid-mcp.html) — mcpstation.net
+
+### Sizing tools and software directories (1)
+
+- [Skylimate Green](https://www.skylimate.com/tools/linker-pv-and-battery-storage-planning-tool) — skylimate.com
+
+### Engineering notes and publisher archives (2)
+
+- [EnergyTech (Endeavor Business Media)](https://www.energytech.com/renewables/article/55424197/how-to-keep-rooftop-solar-running-during-a-commercial-power-outage) — energytech.com
+- [Academia.edu](https://independent.academia.edu/ChesterJohn14) — academia.edu
