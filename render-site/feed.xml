@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://de-linker.onrender.com/feed.xml</id>
   <title>European storage engineering updates</title>
-  <updated>2026-12-12T11:51:32+08:00</updated>
+  <updated>2026-12-29T07:10:00+00:00</updated>
   <author>
     <name>Linker Technology GmbH</name>
   </author>
@@ -28,7 +28,7 @@
   </entry>
   <entry>
     <id>https://de-linker.onrender.com/european-b2b-registries-and-verification-directory.html</id>
-    <title>232 public records</title>
+    <title>283 public records</title>
     <updated>2026-12-12T11:51:32+08:00</updated>
     <link rel="alternate" href="https://de-linker.onrender.com/european-b2b-registries-and-verification-directory.html" />
     <content type="html">&lt;ul&gt;
